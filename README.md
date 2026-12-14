@@ -14,7 +14,6 @@ This repository contains the code, data, experiment definitions and the existing
 | `scripts/` | Data preprocessing, annotation scoring, label analysis, and the JEV/Clef comparison report |
 | `data/processed/` | Preprocessed AgentDojo tasks and semantic items derived from PrivacyLens |
 | `data/annotation/` | Blind annotation sheets and the provisional label scoring (see "Semantic labels") |
-| `docs/` | Definitions and protocols (see below) |
 | `results/` | Outputs of every experiment, with logs and the package versions used (`environment.txt`) |
 | `results/clef/`, `results/comparative/` | The same experiments with the second classifier (Clef), and the JEV vs. Clef comparison |
 | `results/agent_qwen3-coder_30b/` | Live experiments E7, E8 and E10 rerun with a stronger 30-billion-parameter agent |
@@ -26,14 +25,11 @@ This repository contains the code, data, experiment definitions and the existing
 
 | Document | Defines |
 |---|---|
-| [docs/reseach_proposal.pdf](docs/reseach_proposal.pdf) | Research questions, hypotheses H1 to H6, and the method |
-| [docs/assurance_proof.md](docs/assurance_proof.md) | The assurance equivalence result (incremental decision = full re-verification), its conditions, and its proof |
 | `src/stateguard/domains.py` | The safety invariants, state variables and tool effects for the workspace and banking domains (`_build_invariants`) |
-| [docs/policy_changelog.md](docs/policy_changelog.md) | Every change between policy v1 and v2, with the reason and the results that prompted it |
-| [docs/jev_protocol.md](docs/jev_protocol.md) | Protocol for E6 to E9: thresholds, semantic evidence, live-agent runs and their deviations |
-| [docs/clef_extension.md](docs/clef_extension.md), [docs/StateGuard_Clef_Experimental_Instructions.md](docs/StateGuard_Clef_Experimental_Instructions.md) | The second-classifier (Clef) extension: route, manifest and status |
-| [docs/annotation_guidelines.md](docs/annotation_guidelines.md) | Labeling rules for the semantic items |
-| [docs/preliminary_results.md](docs/preliminary_results.md) | Results for each experiment and their limits |
+| `src/stateguard/core.py`, `src/stateguard/guard.py` | The dependency graph, affected-invariant selection, status cache, and the full and incremental decisions |
+| `src/stateguard/semantics.py` | Semantic predicates and how classifier confidence restricts their values |
+| `experiments/scenarios.py` | The authored multi-step scenarios S1 to S6 |
+| Docstring at the top of each `experiments/e*.py` | What each experiment measures and how it is scored |
 
 ## Experiments
 
