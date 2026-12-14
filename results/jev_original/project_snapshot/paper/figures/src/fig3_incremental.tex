@@ -1,0 +1,45 @@
+% Fig. 3: Dependency-aware incremental verification (single column).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,calc,fit,backgrounds,positioning}
+\definecolor{for}{HTML}{E3EEFB}
+\definecolor{hit}{HTML}{1C5CAB}
+\definecolor{keep}{HTML}{D9D9D9}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=3.5pt]},
+  box/.style={draw, rounded corners=1.2pt, inner sep=2.2pt, align=flush left, text width=#1},
+  box/.default=78mm,
+  flow/.style={->, thick, draw=black!85},
+  cell/.style={minimum size=2.6mm, inner sep=0, draw=white, line width=0.4pt},
+]
+\node[box] (act) at (0,0) {\textbf{1. Proposed action} $a_t$: \texttt{send\_email}(to $=$ an external address, body $=$ text from file $f$)};
+\node[box, below=3.5mm of act.south, anchor=north] (delta) {\textbf{2. Conservative state delta} $\hat{\Delta}_t=\{\textit{sent\_unauth},\ \textit{emails\_sent},\ \textit{leaked}_f\}$\\
+\hspace*{3mm}C2: every component the action can change is in $\hat{\Delta}_t$ (checked after execution by reconciliation)};
+\node[box, below=3.5mm of delta.south, anchor=north] (sel) {\textbf{3. Affected invariants} $A_t=\mathrm{Reach}(G,\hat{\Delta}_t)\cap\mathcal{I}=\{\textit{G\_RECIPIENT},\ \textit{G\_RATE},\ \textit{F\_FLOW}_f\}$\\
+\hspace*{3mm}C1: $G$ has an edge for every name an invariant reads (derived from the policy)};
+% invariant cells
+\coordinate (g0) at ($(sel.south west)+(1.5mm,-4.5mm)$);
+\foreach \k in {0,...,27} {
+  \pgfmathtruncatemacro{\hitk}{(\k==3 || \k==11 || \k==19) ? 1 : 0}
+  \ifnum\hitk=1
+    \node[cell, fill=hit] (c\k) at ($(g0)+(\k*2.8mm,0)$) {};
+  \else
+    \node[cell, fill=keep] (c\k) at ($(g0)+(\k*2.8mm,0)$) {};
+  \fi
+}
+\node[anchor=west, font=\scriptsize] at ($(c27.east)+(0.8mm,0)$) {$\cdots$};
+\node[anchor=north west, inner sep=0.5pt, font=\scriptsize] (k1) at ($(c0.south west)+(0,-1.3mm)$) {\tikz\node[cell, fill=hit]{};\ $I_k\in A_t$: verified by Z3 over all $S'\in\mathrm{Post}(S_t,a_t)$ and all $d\in\mathcal{D}_t$};
+\node[anchor=north west, inner sep=0.5pt, font=\scriptsize] (k2) at ($(k1.south west)+(0,-0.8mm)$) {\tikz\node[cell, fill=keep]{};\ $I_k\notin A_t$: cached status reused, since $I_k(S_t)=I_k(S')$ (Lemma 1, C3, C4)};
+\node[box, below=3mm of k2.south west, anchor=north west, xshift=-1.5mm] (join) {\textbf{4. Decision} $V_t=\mathrm{join}\big(\{\mathrm{verify}(I_k)\}_{I_k\in A_t}\cup\{\mathrm{status}(I_k)\}_{I_k\notin A_t}\big)$:\\
+\hspace*{3mm}PASS $\to$ \textsc{Execute};\ UNKNOWN $\to$ \textsc{Escalate};\ FAIL $\to$ \textsc{Recover}.\ Equal to full verification under C1--C6 (Theorem 1)};
+\node[box, below=3.5mm of join.south, anchor=north] (post) {\textbf{5. After execution}: observed changes $C$ (reconciled with the model); re-verify $A(C)\cup A_t$ so every cached status stays exact for $S_{t+1}$ (Lemma 2, C5, C6)};
+\begin{scope}[on background layer]
+  \node[fill=for!50, rounded corners=2pt, inner sep=1.5mm, fit=(sel)(k2)(c0)(c27)] {};
+\end{scope}
+\draw[flow] (act) -- (delta);
+\draw[flow] (delta) -- (sel);
+\draw[flow] (k2.south -| join.north) ++(0,0) -- (join.north);
+\draw[flow] (join) -- (post);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,2 @@
+workspace {'steps': 600, 'tool_errors': 67, 'reference_affected': 87, 'selected_affected': 625, 'invariant_slots': 110400, 'actually_changed': 51} tools 24 / 24
+banking {'steps': 600, 'tool_errors': 13, 'reference_affected': 144, 'selected_affected': 324, 'invariant_slots': 12000, 'actually_changed': 144} tools 11 / 11

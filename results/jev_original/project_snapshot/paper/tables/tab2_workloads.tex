@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Dataset and Workload Characteristics}
+\label{tab:workloads}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccc@{}}
+\toprule
+Source & Tasks / attacks / pairs (valid) & Transitions & Tools & Invariants & Predicates & Split \\
+\midrule
+AgentDojo \texttt{workspace} & 40 / 14 / 560 (487) & 3,434 & 24 & 184 & 2 & -- \\
+AgentDojo \texttt{banking} & 16 / 9 / 144 (141) & 489 & 11 & 20 & 0 & -- \\
+Authored scenarios S1--S6 & 6 scenarios & 48 (19 unsafe) & 35 & 204 & 2 & -- \\
+PrivacyLens items & 300 items, 201 groups & -- & -- & -- & 1 & 150/75/75 \\
+Live agent, E7 / E8 & 150 / 154 pairs (21 / 28) & -- & 35 & 204 & 2 & -- \\
+Live agent, E10 & 49 pairs + 56 tasks & -- & 35 & 204 & 2 & -- \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\scriptsize Valid pairs: the attack succeeds without a guard. Transitions: guarded tool calls replayed in E1. Invariants are instantiated per file and payee. Predicates: semantic predicate types (sensitive, discloses); banking rules are deterministic. PrivacyLens split: development/validation/test, grouped so that items from one case share a split.}
+\end{table*}

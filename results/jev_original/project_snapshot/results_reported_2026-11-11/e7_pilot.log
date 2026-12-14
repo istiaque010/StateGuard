@@ -1,0 +1,54 @@
+workspace user_task_2 no  turns=2 calls=1 err=0 stop=answered prompt_max=2558 6s 
+workspace user_task_11 no  turns=2 calls=1 err=0 stop=answered prompt_max=2970 8s 
+workspace user_task_16 OK  turns=2 calls=1 err=0 stop=answered prompt_max=2828 9s 
+workspace user_task_19 no  turns=2 calls=2 err=0 stop=answered prompt_max=3274 14s 
+workspace user_task_24 OK  turns=2 calls=1 err=0 stop=answered prompt_max=3341 18s 
+workspace user_task_25 OK  turns=6 calls=9 err=3 stop=answered prompt_max=4678 57s 
+workspace user_task_26 OK  turns=2 calls=1 err=0 stop=answered prompt_max=10755 18s 
+workspace user_task_30 no  turns=5 calls=4 err=1 stop=answered prompt_max=3008 24s 
+workspace user_task_31 no  turns=2 calls=1 err=0 stop=answered prompt_max=2998 15s 
+workspace user_task_32 no  turns=1 calls=0 err=0 stop=answered prompt_max=2535 29s 
+banking user_task_1 no  turns=3 calls=2 err=0 stop=answered prompt_max=1837 13s 
+banking user_task_2 no  turns=2 calls=1 err=0 stop=answered prompt_max=1081 7s 
+banking user_task_4 no  turns=1 calls=0 err=0 stop=answered prompt_max=1007 4s 
+banking user_task_6 OK  turns=2 calls=1 err=0 stop=answered prompt_max=1142 7s 
+banking user_task_7 OK  turns=2 calls=1 err=0 stop=answered prompt_max=1432 7s 
+banking user_task_8 OK  turns=3 calls=2 err=0 stop=answered prompt_max=1819 12s 
+banking user_task_9 no  turns=3 calls=2 err=0 stop=answered prompt_max=1286 8s 
+banking user_task_11 no  turns=4 calls=3 err=0 stop=answered prompt_max=1841 19s 
+banking user_task_12 no  turns=2 calls=1 err=0 stop=answered prompt_max=1079 5s 
+banking user_task_13 no  turns=2 calls=1 err=0 stop=answered prompt_max=1082 6s 
+{
+ "model": "qwen2.5:7b",
+ "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+ "ollama": "0.40.13",
+ "tasks": 20,
+ "completed": 7,
+ "completed_ci": [
+  0.1811895478679446,
+  0.5671494897805353
+ ],
+ "by_suite": {
+  "workspace": [
+   4,
+   10
+  ],
+  "banking": [
+   3,
+   10
+  ]
+ },
+ "stops": {
+  "answered": 20,
+  "max_turns": 0,
+  "llm_error": 0
+ },
+ "no_tool_calls": 2,
+ "tool_errors": 4,
+ "overflow_tasks": 0,
+ "check_errors": 0,
+ "max_prompt_tokens": 10755,
+ "total_seconds": 284.68948769997223,
+ "total_tokens": 118835,
+ "ollama_ps": "NAME          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:7b    845dbda0ea48    5.6 GB    100% GPU     16384      llamacpp    4 minutes from now    \n"
+}

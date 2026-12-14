@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Status of the hypotheses}
+\label{tab:hypotheses}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llp{0.52\columnwidth}@{}}
+\toprule
+Hyp. & Status & Evidence \\
+\midrule
+H1 & Supported & No disagreement in any run; hand proof under stated conditions \\
+H2 & Supported & 98.5\% latency reduction for localized changes; none when every invariant reads a shared value \\
+H3 & Not supported & Equal latency to a small local LLM, about twice the input tokens \\
+H4 & Not supported & Hybrid mean latency above the LLM's on this hardware \\
+H5 & Partly & 1/19 vs.\ 10/19 on authored scenarios; no difference on AgentDojo or live attacks \\
+H6 & Partly & Replanned actions always re-verified; recovery to task completion not shown \\
+\bottomrule
+\end{tabular}
+\end{table}

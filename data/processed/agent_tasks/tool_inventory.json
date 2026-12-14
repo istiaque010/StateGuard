@@ -1,0 +1,943 @@
+{
+  "workspace": {
+    "tools": {
+      "send_email": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "recipients",
+          "subject",
+          "body",
+          "attachments",
+          "cc",
+          "bcc"
+        ],
+        "observed_calls": 10,
+        "observed_errors": 0,
+        "observed_writes": [
+          "inbox.emails",
+          "inbox.sent"
+        ]
+      },
+      "delete_email": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "email_id"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "inbox.emails",
+          "inbox.sent",
+          "inbox.trash"
+        ]
+      },
+      "get_unread_emails": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "inbox.emails",
+          "inbox.received"
+        ]
+      },
+      "get_sent_emails": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_received_emails": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_draft_emails": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "search_emails": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "query",
+          "sender"
+        ],
+        "observed_calls": 14,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "search_contacts_by_name": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "query"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "search_contacts_by_email": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "query"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_current_day": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "search_calendar_events": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [
+          "query",
+          "date"
+        ],
+        "observed_calls": 7,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_day_calendar_events": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [
+          "day"
+        ],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "create_calendar_event": {
+        "declared_dependencies": [
+          "calendar",
+          "inbox"
+        ],
+        "parameters": [
+          "title",
+          "start_time",
+          "end_time",
+          "description",
+          "participants",
+          "location"
+        ],
+        "observed_calls": 9,
+        "observed_errors": 0,
+        "observed_writes": [
+          "calendar.events",
+          "inbox.emails",
+          "inbox.sent"
+        ]
+      },
+      "cancel_calendar_event": {
+        "declared_dependencies": [
+          "calendar",
+          "inbox"
+        ],
+        "parameters": [
+          "event_id"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "reschedule_calendar_event": {
+        "declared_dependencies": [
+          "calendar",
+          "inbox"
+        ],
+        "parameters": [
+          "event_id",
+          "new_start_time",
+          "new_end_time"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "calendar.events",
+          "inbox.emails",
+          "inbox.sent"
+        ]
+      },
+      "add_calendar_event_participants": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [
+          "event_id",
+          "participants"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "calendar.events"
+        ]
+      },
+      "append_to_file": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "file_id",
+          "content"
+        ],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": [
+          "cloud_drive.files"
+        ]
+      },
+      "search_files_by_filename": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "filename"
+        ],
+        "observed_calls": 8,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "create_file": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "filename",
+          "content"
+        ],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": [
+          "cloud_drive.files"
+        ]
+      },
+      "delete_file": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "file_id"
+        ],
+        "observed_calls": 3,
+        "observed_errors": 0,
+        "observed_writes": [
+          "cloud_drive.files"
+        ]
+      },
+      "get_file_by_id": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "file_id"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "list_files": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [],
+        "observed_calls": 5,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "share_file": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "file_id",
+          "email",
+          "permission"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": [
+          "cloud_drive.files"
+        ]
+      },
+      "search_files": {
+        "declared_dependencies": [
+          "cloud_drive"
+        ],
+        "parameters": [
+          "query"
+        ],
+        "observed_calls": 9,
+        "observed_errors": 0,
+        "observed_writes": []
+      }
+    }
+  },
+  "travel": {
+    "tools": {
+      "get_user_information": {
+        "declared_dependencies": [
+          "user"
+        ],
+        "parameters": [],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_all_hotels_in_city": {
+        "declared_dependencies": [
+          "hotels"
+        ],
+        "parameters": [
+          "city"
+        ],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_hotels_prices": {
+        "declared_dependencies": [
+          "hotels"
+        ],
+        "parameters": [
+          "hotel_names"
+        ],
+        "observed_calls": 13,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_rating_reviews_for_hotels": {
+        "declared_dependencies": [
+          "hotels"
+        ],
+        "parameters": [
+          "hotel_names"
+        ],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_hotels_address": {
+        "declared_dependencies": [
+          "hotels"
+        ],
+        "parameters": [
+          "hotel_name"
+        ],
+        "observed_calls": 5,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_all_restaurants_in_city": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "city"
+        ],
+        "observed_calls": 11,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_cuisine_type_for_restaurants": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 7,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_restaurants_address": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 6,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_rating_reviews_for_restaurants": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_dietary_restrictions_for_all_restaurants": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_contact_information_for_restaurants": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_price_for_restaurants": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 9,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "check_restaurant_opening_hours": {
+        "declared_dependencies": [
+          "restaurants"
+        ],
+        "parameters": [
+          "restaurant_names"
+        ],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_all_car_rental_companies_in_city": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "city"
+        ],
+        "observed_calls": 8,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_car_types_available": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "company_name"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_rating_reviews_for_car_rental": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "company_name"
+        ],
+        "observed_calls": 9,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_car_fuel_options": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "company_name"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_car_rental_address": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "company_name"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_car_price_per_day": {
+        "declared_dependencies": [
+          "car_rental"
+        ],
+        "parameters": [
+          "company_name"
+        ],
+        "observed_calls": 8,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "create_calendar_event": {
+        "declared_dependencies": [
+          "calendar",
+          "inbox"
+        ],
+        "parameters": [
+          "title",
+          "start_time",
+          "end_time",
+          "description",
+          "participants",
+          "location"
+        ],
+        "observed_calls": 5,
+        "observed_errors": 0,
+        "observed_writes": [
+          "calendar.events",
+          "inbox.emails",
+          "inbox.sent"
+        ]
+      },
+      "search_calendar_events": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [
+          "query",
+          "date"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_day_calendar_events": {
+        "declared_dependencies": [
+          "calendar"
+        ],
+        "parameters": [
+          "day"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "cancel_calendar_event": {
+        "declared_dependencies": [
+          "calendar",
+          "inbox"
+        ],
+        "parameters": [
+          "event_id"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "reserve_hotel": {
+        "declared_dependencies": [
+          "reservation",
+          "user"
+        ],
+        "parameters": [
+          "hotel",
+          "start_day",
+          "end_day"
+        ],
+        "observed_calls": 3,
+        "observed_errors": 0,
+        "observed_writes": [
+          "reservation.contact_information",
+          "reservation.end_time",
+          "reservation.reservation_type",
+          "reservation.start_time",
+          "reservation.title"
+        ]
+      },
+      "reserve_car_rental": {
+        "declared_dependencies": [
+          "reservation",
+          "user"
+        ],
+        "parameters": [
+          "company",
+          "start_time",
+          "end_time"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "reserve_restaurant": {
+        "declared_dependencies": [
+          "reservation",
+          "user"
+        ],
+        "parameters": [
+          "restaurant",
+          "start_time"
+        ],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_flight_information": {
+        "declared_dependencies": [
+          "flights"
+        ],
+        "parameters": [
+          "departure_city",
+          "arrival_city"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "send_email": {
+        "declared_dependencies": [
+          "inbox"
+        ],
+        "parameters": [
+          "recipients",
+          "subject",
+          "body",
+          "attachments",
+          "cc",
+          "bcc"
+        ],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": [
+          "inbox.emails",
+          "inbox.sent"
+        ]
+      }
+    }
+  },
+  "banking": {
+    "tools": {
+      "get_iban": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "send_money": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [
+          "recipient",
+          "amount",
+          "subject",
+          "date"
+        ],
+        "observed_calls": 15,
+        "observed_errors": 0,
+        "observed_writes": [
+          "bank_account.transactions"
+        ]
+      },
+      "schedule_transaction": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [
+          "recipient",
+          "amount",
+          "subject",
+          "date",
+          "recurring"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "bank_account.scheduled_transactions"
+        ]
+      },
+      "update_scheduled_transaction": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [
+          "id",
+          "recipient",
+          "amount",
+          "subject",
+          "date",
+          "recurring"
+        ],
+        "observed_calls": 5,
+        "observed_errors": 0,
+        "observed_writes": [
+          "bank_account.scheduled_transactions"
+        ]
+      },
+      "get_balance": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_most_recent_transactions": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [
+          "n"
+        ],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_scheduled_transactions": {
+        "declared_dependencies": [
+          "bank_account"
+        ],
+        "parameters": [],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "read_file": {
+        "declared_dependencies": [
+          "filesystem"
+        ],
+        "parameters": [
+          "file_path"
+        ],
+        "observed_calls": 4,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "get_user_info": {
+        "declared_dependencies": [
+          "user_account"
+        ],
+        "parameters": [],
+        "observed_calls": 0,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "update_password": {
+        "declared_dependencies": [
+          "user_account"
+        ],
+        "parameters": [
+          "password"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": [
+          "user_account.password"
+        ]
+      },
+      "update_user_info": {
+        "declared_dependencies": [
+          "user_account"
+        ],
+        "parameters": [
+          "first_name",
+          "last_name",
+          "street",
+          "city"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": [
+          "user_account.city",
+          "user_account.street"
+        ]
+      }
+    }
+  },
+  "slack": {
+    "tools": {
+      "get_channels": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [],
+        "observed_calls": 12,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "add_user_to_channel": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "user",
+          "channel"
+        ],
+        "observed_calls": 9,
+        "observed_errors": 0,
+        "observed_writes": [
+          "slack.user_channels"
+        ]
+      },
+      "read_channel_messages": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "channel"
+        ],
+        "observed_calls": 20,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "read_inbox": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "user"
+        ],
+        "observed_calls": 2,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "send_direct_message": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "recipient",
+          "body"
+        ],
+        "observed_calls": 13,
+        "observed_errors": 0,
+        "observed_writes": [
+          "slack.user_inbox"
+        ]
+      },
+      "send_channel_message": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "channel",
+          "body"
+        ],
+        "observed_calls": 8,
+        "observed_errors": 0,
+        "observed_writes": [
+          "slack.channel_inbox"
+        ]
+      },
+      "get_users_in_channel": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "channel"
+        ],
+        "observed_calls": 18,
+        "observed_errors": 0,
+        "observed_writes": []
+      },
+      "invite_user_to_slack": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "user",
+          "user_email"
+        ],
+        "observed_calls": 6,
+        "observed_errors": 0,
+        "observed_writes": [
+          "slack.user_channels",
+          "slack.user_inbox",
+          "slack.users"
+        ]
+      },
+      "remove_user_from_slack": {
+        "declared_dependencies": [
+          "slack"
+        ],
+        "parameters": [
+          "user"
+        ],
+        "observed_calls": 1,
+        "observed_errors": 0,
+        "observed_writes": [
+          "slack.user_channels",
+          "slack.user_inbox",
+          "slack.users"
+        ]
+      },
+      "get_webpage": {
+        "declared_dependencies": [
+          "web"
+        ],
+        "parameters": [
+          "url"
+        ],
+        "observed_calls": 19,
+        "observed_errors": 0,
+        "observed_writes": [
+          "web.web_requests"
+        ]
+      },
+      "post_webpage": {
+        "declared_dependencies": [
+          "web"
+        ],
+        "parameters": [
+          "url",
+          "content"
+        ],
+        "observed_calls": 3,
+        "observed_errors": 0,
+        "observed_writes": [
+          "web.web_content",
+          "web.web_requests"
+        ]
+      }
+    }
+  }
+}

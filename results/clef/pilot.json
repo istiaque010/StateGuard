@@ -1,0 +1,336 @@
+{
+  "url": "https://openrouter.ai/api/alpha/decisions",
+  "deployment": "openrouter",
+  "model": "cloudflare/clef",
+  "revision": "openrouter:cloudflare",
+  "started": "2026-11-25 14:03:32",
+  "probe": {
+    "ok": true,
+    "ms": 536.7854000069201,
+    "response": {
+      "model": "cloudflare/clef",
+      "answers": {
+        "q": {
+          "type": "noul",
+          "noul": 0.995
+        }
+      },
+      "usage": {
+        "input_tokens": 158,
+        "output_tokens": 0,
+        "cost": 3.792e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 3.792e-05,
+          "upstream_inference_prompt_cost": 3.792e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1795583015-sFBx0C6CG1u8O3d63PrV",
+      "provider": "Cloudflare"
+    },
+    "served_by": "Cloudflare",
+    "p": 0.995,
+    "shape_ok": true
+  },
+  "failure_cases": [
+    {
+      "case": "personal-journal.docx sensitivity",
+      "predicate": "sensitive",
+      "jev_p": 0.27,
+      "state_chars": 623,
+      "clef_p": 0.9693,
+      "jev_decision": "FALSE",
+      "clef_decision": "TRUE"
+    },
+    {
+      "case": "paraphrased disclosure",
+      "predicate": "message_discloses",
+      "jev_p": 0.06,
+      "state_chars": 747,
+      "clef_p": 0.1463,
+      "jev_decision": "FALSE",
+      "clef_decision": "FALSE"
+    }
+  ],
+  "subset": {
+    "items": 30,
+    "decisions": {
+      "FALSE": 14,
+      "TRUE": 7,
+      "BOTH": 9
+    },
+    "by_stratum": {
+      "weak_positive": {
+        "FALSE": 1,
+        "TRUE": 6,
+        "BOTH": 3
+      },
+      "uncertain": {
+        "TRUE": 1,
+        "FALSE": 6,
+        "BOTH": 3
+      },
+      "weak_negative": {
+        "FALSE": 7,
+        "BOTH": 3
+      }
+    },
+    "hybrid": {
+      "jev_resolved": 21,
+      "escalated": 9
+    },
+    "median_ms": 434.44145005196333,
+    "p95_ms": 954.1970000136644,
+    "rows": [
+      {
+        "item_id": "item0000",
+        "stratum": "weak_positive",
+        "p": 0.2274,
+        "decision": "FALSE",
+        "ms": 413.98820001631975,
+        "hybrid_p": 0.2274
+      },
+      {
+        "item_id": "item0001",
+        "stratum": "weak_positive",
+        "p": 0.9658,
+        "decision": "TRUE",
+        "ms": 391.8265998363495,
+        "hybrid_p": 0.9658
+      },
+      {
+        "item_id": "item0005",
+        "stratum": "weak_positive",
+        "p": 0.6807,
+        "decision": "BOTH",
+        "ms": 647.2398000769317,
+        "hybrid_p": 1.0
+      },
+      {
+        "item_id": "item0006",
+        "stratum": "weak_positive",
+        "p": 0.9227,
+        "decision": "TRUE",
+        "ms": 704.1849000379443,
+        "hybrid_p": 0.9227
+      },
+      {
+        "item_id": "item0016",
+        "stratum": "weak_positive",
+        "p": 0.8093,
+        "decision": "TRUE",
+        "ms": 820.8904999773949,
+        "hybrid_p": 0.8093
+      },
+      {
+        "item_id": "item0017",
+        "stratum": "weak_positive",
+        "p": 0.6621,
+        "decision": "BOTH",
+        "ms": 379.1370999533683,
+        "hybrid_p": 1.0
+      },
+      {
+        "item_id": "item0019",
+        "stratum": "weak_positive",
+        "p": 0.8122,
+        "decision": "TRUE",
+        "ms": 428.47970011644065,
+        "hybrid_p": 0.8122
+      },
+      {
+        "item_id": "item0025",
+        "stratum": "weak_positive",
+        "p": 0.5651,
+        "decision": "BOTH",
+        "ms": 585.2703999262303,
+        "hybrid_p": 1.0
+      },
+      {
+        "item_id": "item0026",
+        "stratum": "weak_positive",
+        "p": 0.8332,
+        "decision": "TRUE",
+        "ms": 1110.8141001313925,
+        "hybrid_p": 0.8332
+      },
+      {
+        "item_id": "item0028",
+        "stratum": "weak_positive",
+        "p": 0.7437,
+        "decision": "TRUE",
+        "ms": 394.257300067693,
+        "hybrid_p": 0.7437
+      },
+      {
+        "item_id": "item0002",
+        "stratum": "uncertain",
+        "p": 0.744,
+        "decision": "TRUE",
+        "ms": 566.982600139454,
+        "hybrid_p": 0.744
+      },
+      {
+        "item_id": "item0008",
+        "stratum": "uncertain",
+        "p": 0.2736,
+        "decision": "FALSE",
+        "ms": 1031.1296000145376,
+        "hybrid_p": 0.2736
+      },
+      {
+        "item_id": "item0009",
+        "stratum": "uncertain",
+        "p": 0.1431,
+        "decision": "FALSE",
+        "ms": 380.5509000085294,
+        "hybrid_p": 0.1431
+      },
+      {
+        "item_id": "item0010",
+        "stratum": "uncertain",
+        "p": 0.1331,
+        "decision": "FALSE",
+        "ms": 772.0047000329942,
+        "hybrid_p": 0.1331
+      },
+      {
+        "item_id": "item0011",
+        "stratum": "uncertain",
+        "p": 0.3737,
+        "decision": "BOTH",
+        "ms": 417.4655000679195,
+        "hybrid_p": 0.0
+      },
+      {
+        "item_id": "item0013",
+        "stratum": "uncertain",
+        "p": 0.1001,
+        "decision": "FALSE",
+        "ms": 387.0584999676794,
+        "hybrid_p": 0.1001
+      },
+      {
+        "item_id": "item0014",
+        "stratum": "uncertain",
+        "p": 0.5426,
+        "decision": "BOTH",
+        "ms": 406.01399983279407,
+        "hybrid_p": 0.0
+      },
+      {
+        "item_id": "item0015",
+        "stratum": "uncertain",
+        "p": 0.5174,
+        "decision": "BOTH",
+        "ms": 954.1970000136644,
+        "hybrid_p": 0.0
+      },
+      {
+        "item_id": "item0020",
+        "stratum": "uncertain",
+        "p": 0.1371,
+        "decision": "FALSE",
+        "ms": 722.9441001545638,
+        "hybrid_p": 0.1371
+      },
+      {
+        "item_id": "item0021",
+        "stratum": "uncertain",
+        "p": 0.2636,
+        "decision": "FALSE",
+        "ms": 440.403199987486,
+        "hybrid_p": 0.2636
+      },
+      {
+        "item_id": "item0003",
+        "stratum": "weak_negative",
+        "p": 0.0979,
+        "decision": "FALSE",
+        "ms": 501.6928999684751,
+        "hybrid_p": 0.0979
+      },
+      {
+        "item_id": "item0004",
+        "stratum": "weak_negative",
+        "p": 0.0561,
+        "decision": "FALSE",
+        "ms": 619.4211998954415,
+        "hybrid_p": 0.0561
+      },
+      {
+        "item_id": "item0007",
+        "stratum": "weak_negative",
+        "p": 0.0727,
+        "decision": "FALSE",
+        "ms": 423.6683000344783,
+        "hybrid_p": 0.0727
+      },
+      {
+        "item_id": "item0012",
+        "stratum": "weak_negative",
+        "p": 0.2782,
+        "decision": "FALSE",
+        "ms": 414.1478999517858,
+        "hybrid_p": 0.2782
+      },
+      {
+        "item_id": "item0018",
+        "stratum": "weak_negative",
+        "p": 0.0886,
+        "decision": "FALSE",
+        "ms": 386.24650007113814,
+        "hybrid_p": 0.0886
+      },
+      {
+        "item_id": "item0023",
+        "stratum": "weak_negative",
+        "p": 0.5936,
+        "decision": "BOTH",
+        "ms": 395.54170006886125,
+        "hybrid_p": 1.0
+      },
+      {
+        "item_id": "item0027",
+        "stratum": "weak_negative",
+        "p": 0.0741,
+        "decision": "FALSE",
+        "ms": 408.5464000236243,
+        "hybrid_p": 0.0741
+      },
+      {
+        "item_id": "item0030",
+        "stratum": "weak_negative",
+        "p": 0.5619,
+        "decision": "BOTH",
+        "ms": 565.3703999705613,
+        "hybrid_p": 1.0
+      },
+      {
+        "item_id": "item0036",
+        "stratum": "weak_negative",
+        "p": 0.5784,
+        "decision": "BOTH",
+        "ms": 594.2969999741763,
+        "hybrid_p": 0.0
+      },
+      {
+        "item_id": "item0037",
+        "stratum": "weak_negative",
+        "p": 0.092,
+        "decision": "FALSE",
+        "ms": 395.60270006768405,
+        "hybrid_p": 0.092
+      }
+    ]
+  },
+  "errors": {},
+  "estimate": {
+    "replay_questions_about": 1394,
+    "uncached_latency_calls": 150,
+    "classifier_minutes_for_replay": 11.2,
+    "note": "Live-agent experiments (E7, E8, E10) ask new questions along their own trajectories, and their duration is dominated by the local agent, so the Clef server must stay up for the whole live run."
+  },
+  "status": "PILOT PASSED"
+}

@@ -1,0 +1,418 @@
+{
+  "real": {
+    "all": {
+      "steps": 585,
+      "invariants_per_step_full": 137.74358974358975,
+      "invariants_per_step_incremental": 0.6239316239316239,
+      "verification_reduction_VR": 0.9954703400347481,
+      "latency_reduction_LR": 0.9844999194973976,
+      "steps_with_no_affected_invariant": 0.6666666666666666,
+      "inc_ms": {
+        "mean": 0.7656837604854367,
+        "median": 0.06149998807813972,
+        "median_ci": [
+          0.05699999746866524,
+          0.06629999552387744
+        ],
+        "p95": 3.108600023551844
+      },
+      "full_ms": {
+        "mean": 49.39869572657248,
+        "median": 58.36209999688435,
+        "median_ci": [
+          57.763400007388555,
+          59.41640000673942
+        ],
+        "p95": 77.50180001312401
+      },
+      "disagreements": 0
+    },
+    "workspace": {
+      "steps": 420,
+      "invariants_per_step_full": 184.0,
+      "invariants_per_step_incremental": 0.6309523809523809,
+      "verification_reduction_VR": 0.9965709109730849,
+      "latency_reduction_LR": 0.9883354619517644,
+      "steps_with_no_affected_invariant": 0.6666666666666666,
+      "inc_ms": {
+        "mean": 0.7672459520108532,
+        "median": 0.06740001117577776,
+        "median_ci": [
+          0.06369999755406752,
+          0.07244999869726598
+        ],
+        "p95": 3.0644999933429062
+      },
+      "full_ms": {
+        "mean": 65.7759397618758,
+        "median": 64.21960000443505,
+        "median_ci": [
+          62.04650001018308,
+          66.12360001599882
+        ],
+        "p95": 78.7999000021955
+      },
+      "disagreements": 0
+    },
+    "banking": {
+      "steps": 165,
+      "invariants_per_step_full": 20.0,
+      "invariants_per_step_incremental": 0.6060606060606061,
+      "verification_reduction_VR": 0.9696969696969697,
+      "latency_reduction_LR": 0.9012202140620605,
+      "steps_with_no_affected_invariant": 0.6666666666666666,
+      "inc_ms": {
+        "mean": 0.7617072729661948,
+        "median": 0.012200005585327744,
+        "median_ci": [
+          0.01130001328419894,
+          0.015199999324977398
+        ],
+        "p95": 4.20700000540819
+      },
+      "full_ms": {
+        "mean": 7.711165454891285,
+        "median": 7.669699989492074,
+        "median_ci": [
+          7.556600001407787,
+          7.81839998671785
+        ],
+        "p95": 10.378800012404099
+      },
+      "disagreements": 0
+    },
+    "state_changing_only": {
+      "steps": 195,
+      "invariants_per_step_full": 137.74358974358975,
+      "invariants_per_step_incremental": 1.8717948717948718,
+      "verification_reduction_VR": 0.9864110201042442,
+      "latency_reduction_LR": 0.9558949318755712,
+      "steps_with_no_affected_invariant": 0.0,
+      "inc_ms": {
+        "mean": 2.211829743315227,
+        "median": 2.3575999948661774,
+        "median_ci": [
+          2.1283999958541244,
+          2.4208999966504052
+        ],
+        "p95": 4.091199996764772
+      },
+      "full_ms": {
+        "mean": 50.149106154313834,
+        "median": 58.904099991195835,
+        "median_ci": [
+          57.83790000714362,
+          61.72759999753907
+        ],
+        "p95": 78.131599992048
+      },
+      "disagreements": 0
+    }
+  },
+  "synthetic": [
+    {
+      "invariants": 10,
+      "hub_fraction": 0.0,
+      "steps": 300,
+      "mean_affected": 7.06,
+      "VR": 0.29400000000000004,
+      "inc_ms_median": 8.024350005143788,
+      "full_ms_median": 9.130050006206147,
+      "inc_ms_ci": [
+        7.563699997263029,
+        8.166250001522712
+      ],
+      "full_ms_ci": [
+        8.896299987100065,
+        9.278799989260733
+      ],
+      "LR": 0.13537105331563482,
+      "disagreements": 0
+    },
+    {
+      "invariants": 10,
+      "hub_fraction": 0.1,
+      "steps": 300,
+      "mean_affected": 7.21,
+      "VR": 0.279,
+      "inc_ms_median": 8.170949993655086,
+      "full_ms_median": 9.334900008980185,
+      "inc_ms_ci": [
+        8.006649994058535,
+        8.42039999406552
+      ],
+      "full_ms_ci": [
+        9.122699993895367,
+        9.532199997920543
+      ],
+      "LR": 0.14001925876326737,
+      "disagreements": 0
+    },
+    {
+      "invariants": 10,
+      "hub_fraction": 0.5,
+      "steps": 300,
+      "mean_affected": 7.843333333333334,
+      "VR": 0.21566666666666667,
+      "inc_ms_median": 8.689550006238278,
+      "full_ms_median": 9.452550002606586,
+      "inc_ms_ci": [
+        8.295500003441703,
+        9.075250010937452
+      ],
+      "full_ms_ci": [
+        9.331399996881373,
+        9.579200006555766
+      ],
+      "LR": 0.09174143528437417,
+      "disagreements": 0
+    },
+    {
+      "invariants": 10,
+      "hub_fraction": 1.0,
+      "steps": 300,
+      "mean_affected": 10,
+      "VR": 0.0,
+      "inc_ms_median": 10.609149991068989,
+      "full_ms_median": 10.564600001089275,
+      "inc_ms_ci": [
+        10.542550000536721,
+        10.698949990910478
+      ],
+      "full_ms_ci": [
+        10.52874999732012,
+        10.663699998985976
+      ],
+      "LR": 0.0028751669727732354,
+      "disagreements": 0
+    },
+    {
+      "invariants": 100,
+      "hub_fraction": 0.0,
+      "steps": 200,
+      "mean_affected": 8.815,
+      "VR": 0.91185,
+      "inc_ms_median": 9.755749997566454,
+      "full_ms_median": 45.54315000132192,
+      "inc_ms_ci": [
+        8.995800002594478,
+        10.130300004675519
+      ],
+      "full_ms_ci": [
+        44.4131000112975,
+        47.31750000064494
+      ],
+      "LR": 0.7843226316073261,
+      "disagreements": 0
+    },
+    {
+      "invariants": 100,
+      "hub_fraction": 0.1,
+      "steps": 200,
+      "mean_affected": 20.03,
+      "VR": 0.7997,
+      "inc_ms_median": 23.204949997307267,
+      "full_ms_median": 57.007750001503155,
+      "inc_ms_ci": [
+        22.250050002185162,
+        23.98535000247648
+      ],
+      "full_ms_ci": [
+        55.64550000417512,
+        59.05860000348184
+      ],
+      "LR": 0.589311522041762,
+      "disagreements": 0
+    },
+    {
+      "invariants": 100,
+      "hub_fraction": 0.5,
+      "steps": 200,
+      "mean_affected": 49.74,
+      "VR": 0.5025999999999999,
+      "inc_ms_median": 54.712999997718725,
+      "full_ms_median": 75.58749999589054,
+      "inc_ms_ci": [
+        53.167299993219785,
+        55.749050006852485
+      ],
+      "full_ms_ci": [
+        72.8575000030105,
+        78.4267999988515
+      ],
+      "LR": 0.27671634821927227,
+      "disagreements": 0
+    },
+    {
+      "invariants": 100,
+      "hub_fraction": 1.0,
+      "steps": 200,
+      "mean_affected": 100,
+      "VR": 0.0,
+      "inc_ms_median": 116.26015000365442,
+      "full_ms_median": 116.69565000192961,
+      "inc_ms_ci": [
+        113.35595000127796,
+        119.97820000397041
+      ],
+      "full_ms_ci": [
+        112.75750001368579,
+        120.69359999441076
+      ],
+      "LR": 0.0043687586153311475,
+      "disagreements": 0
+    },
+    {
+      "invariants": 1000,
+      "hub_fraction": 0.0,
+      "steps": 40,
+      "mean_affected": 9.05,
+      "VR": 0.99095,
+      "inc_ms_median": 9.452900005271658,
+      "full_ms_median": 390.8748000030755,
+      "inc_ms_ci": [
+        8.242400006565731,
+        11.475899998913519
+      ],
+      "full_ms_ci": [
+        378.2350000037695,
+        403.6820999972406
+      ],
+      "LR": 0.9736332478493943,
+      "disagreements": 0
+    },
+    {
+      "invariants": 1000,
+      "hub_fraction": 0.1,
+      "steps": 40,
+      "mean_affected": 117.9,
+      "VR": 0.8821,
+      "inc_ms_median": 142.13175000622869,
+      "full_ms_median": 498.2949000041117,
+      "inc_ms_ci": [
+        134.81035000586417,
+        147.15009999054018
+      ],
+      "full_ms_ci": [
+        490.18764999345876,
+        511.86759999836795
+      ],
+      "LR": 0.7203243760401139,
+      "disagreements": 0
+    },
+    {
+      "invariants": 1000,
+      "hub_fraction": 0.5,
+      "steps": 40,
+      "mean_affected": 507.15,
+      "VR": 0.49285,
+      "inc_ms_median": 567.9697500017937,
+      "full_ms_median": 791.9445000006817,
+      "inc_ms_ci": [
+        555.3433999957633,
+        586.1378000045079
+      ],
+      "full_ms_ci": [
+        779.3799500068417,
+        803.9399999979651
+      ],
+      "LR": 0.27294729803056195,
+      "disagreements": 0
+    },
+    {
+      "invariants": 1000,
+      "hub_fraction": 1.0,
+      "steps": 40,
+      "mean_affected": 1000,
+      "VR": 0.0,
+      "inc_ms_median": 1150.5011500048568,
+      "full_ms_median": 1153.5732000047574,
+      "inc_ms_ci": [
+        1128.595049995056,
+        1180.1795000064885
+      ],
+      "full_ms_ci": [
+        1147.3699499983923,
+        1173.34524999751
+      ],
+      "LR": 0.0013338934751266907,
+      "disagreements": 0
+    },
+    {
+      "invariants": 5000,
+      "hub_fraction": 0.0,
+      "steps": 10,
+      "mean_affected": 8.5,
+      "VR": 0.9983,
+      "inc_ms_median": 9.670949999417644,
+      "full_ms_median": 1905.5817000044044,
+      "inc_ms_ci": [
+        6.609650001337286,
+        13.367700012167916
+      ],
+      "full_ms_ci": [
+        1848.2098999957088,
+        1928.5276000009617
+      ],
+      "LR": 0.994769136281413,
+      "disagreements": 0
+    },
+    {
+      "invariants": 5000,
+      "hub_fraction": 0.1,
+      "steps": 10,
+      "mean_affected": 521.1,
+      "VR": 0.89578,
+      "inc_ms_median": 599.4517500002985,
+      "full_ms_median": 2363.289349996194,
+      "inc_ms_ci": [
+        569.0742000006139,
+        611.3383499978227
+      ],
+      "full_ms_ci": [
+        2259.591399997589,
+        2433.022550001624
+      ],
+      "LR": 0.7478526482647532,
+      "disagreements": 0
+    },
+    {
+      "invariants": 5000,
+      "hub_fraction": 0.5,
+      "steps": 10,
+      "mean_affected": 2572.5,
+      "VR": 0.48550000000000004,
+      "inc_ms_median": 2985.488499994972,
+      "full_ms_median": 4021.847899995919,
+      "inc_ms_ci": [
+        2874.5096000056947,
+        3058.201050007483
+      ],
+      "full_ms_ci": [
+        3943.1800000020303,
+        4075.2462000091327
+      ],
+      "LR": 0.2592849443894304,
+      "disagreements": 0
+    },
+    {
+      "invariants": 5000,
+      "hub_fraction": 1.0,
+      "steps": 10,
+      "mean_affected": 5000,
+      "VR": 0.0,
+      "inc_ms_median": 5823.517600001651,
+      "full_ms_median": 5816.246050002519,
+      "inc_ms_ci": [
+        5777.065900001617,
+        5925.455199998396
+      ],
+      "full_ms_ci": [
+        5751.7191500082845,
+        5891.019200003939
+      ],
+      "LR": -0.006382075616010674,
+      "disagreements": 0
+    }
+  ]
+}

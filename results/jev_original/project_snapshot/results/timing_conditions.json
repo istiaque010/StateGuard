@@ -1,0 +1,1 @@
+{"condition": "idle", "cpu_mean": 19, "samples": 51, "window": "Mon Nov 23 23:54:37 KST 2026", "source": "results/timing_cpu_idle.log", "files": ["e13_scalability_idle.json", "e12_runtime_idle.json"]}

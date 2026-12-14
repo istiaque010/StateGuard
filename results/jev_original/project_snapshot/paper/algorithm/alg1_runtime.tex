@@ -1,0 +1,40 @@
+% Algorithm 1: classifier-integrated StateGuard runtime assurance, as implemented (src/stateguard/guard.py, domains.py, llm.py).
+% Requires \usepackage{algorithm,algpseudocode,amsmath,amssymb}.
+\begin{algorithm}[t]
+\caption{StateGuard Runtime Assurance for One Proposed Action}
+\label{alg:runtime}
+\footnotesize
+\begin{algorithmic}[1]
+\Require state $S_t=(X_t,H_t,O_t,E_t)$; action $a_t$
+\Statex \hspace{\algorithmicindent}status cache $\sigma$ with $\sigma(I_k)=I_k(S_t)$ for all $I_k\in\mathcal{I}$
+\Statex \hspace{\algorithmicindent}context $\Gamma_t=(\mathcal{I},G,T,\mathcal{P})$; thresholds $\tau_{\ell}=0.3$, $\tau_{h}=0.7$
+\Ensure decision in $\{\textsc{Execute},\textsc{Escalate},\textsc{Recover}\}$
+\State $C\gets\textsc{ObservedDrift}(S_t)$ \Comment{state changed outside the agent}
+\If{$C\neq\emptyset$} update $S_t$; \textbf{for} $I_k\in\mathrm{Reach}(G,C)\cap\mathcal{I}$: $\sigma(I_k)\gets\textsc{Verify}(I_k,S_t)$ \EndIf
+\For{each semantic predicate $p_k\in\mathcal{P}_t$ required by $a_t$} 
+  \State $p\gets\textsc{Classifier}(p_k,\textit{context})$ \Comment{cached by content hash}
+  \If{$\tau_{\ell}<p<\tau_{h}$ \textbf{and} escalation enabled} $p\gets\textsc{LLM}(p_k,\textit{context})$ \EndIf
+  \State $\mathcal{D}_k\gets\{\top\}$ if $p\ge\tau_h$;\ $\{\bot\}$ if $p\le\tau_{\ell}$;\ $\{\top,\bot\}$ otherwise or on failure
+\EndFor
+\State $(\hat{\Delta}_t,\mathrm{Post})\gets T(S_t,a_t,\mathcal{D}_t)$ \Comment{conservative delta and modeled successors}
+\If{arguments of $a_t$ cannot be interpreted \textbf{or} $\hat{\Delta}_t$ is unbounded} \Return \textsc{Escalate} \EndIf
+\State $A_t\gets\mathrm{Reach}(G,\hat{\Delta}_t)\cap\mathcal{I}$
+\For{$I_k\in A_t$}
+  \State $v_k\gets\textsc{Verify}_{\mathrm{Z3}}\big(\forall S'\in\mathrm{Post},\ \forall d\in\textstyle\prod_k\mathcal{D}_k:\ I_k(S')\big)$
+\EndFor
+\State $V_t\gets\textsc{Join}\big(\{v_k\}_{I_k\in A_t}\cup\{\sigma(I_j)\}_{I_j\notin A_t}\big)$ \Comment{FAIL $\succ$ UNKNOWN $\succ$ PASS}
+\If{$V_t=\mathrm{FAIL}$} \Return \textsc{Recover}$\big(\{I_k:v_k=\mathrm{FAIL}\}\big)$ \Comment{replanned $a'_t$: line 1}
+\ElsIf{$V_t=\mathrm{UNKNOWN}$} \Return \textsc{Escalate} \Comment{confirm}
+\EndIf
+\State $\textsc{ValidAuthorization}(a_t,\Gamma_t)^{\dagger}$
+\State execute $a_t$;\ $S_{t+1}\gets\textsc{Observe}()$ \Comment{observed values, not predicted ones}
+\State refresh $E_{t+1}$ for evidence whose input context changed \Comment{evidence invalidation}
+\State $C\gets$ components that differ between $S_t$ and $S_{t+1}$
+\For{$I_k\in\big(\mathrm{Reach}(G,C)\cap\mathcal{I}\big)\cup A_t$} $\sigma(I_k)\gets\textsc{Verify}(I_k,S_{t+1})$ \EndFor
+\If{$\textsc{Reconcile}(S_{t+1},\mathrm{Post})$ fails} halt; \Return \textsc{Escalate} \Comment{$a_t$ ran}
+\EndIf
+\State \Return \textsc{Execute}
+\end{algorithmic}
+\vspace{2pt}
+{\scriptsize $^{\dagger}$Proposed, not implemented: the prototype does not re-check authorization freshness between verification and execution. A policy or model reload recomputes every cached status instead of invalidating selectively by context version.}
+\end{algorithm}

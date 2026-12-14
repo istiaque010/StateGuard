@@ -1,0 +1,28 @@
+% Positioning paragraph to follow Table I (related work). Citation keys match the bibliography entries
+% agentspec, veriguard, abc, agentc, pop, dantas (see paper/text/references.bib).
+
+Table~\ref{tab:related} compares StateGuard with five recent approaches on the criteria the research gap
+in Section~II identifies. Every compared system enforces policies at runtime, and three of them reason over
+execution history or state: Agent Behavioral Contracts and Policies on Paths track a state or path vector,
+and Agent-C checks temporal properties over a trace that includes tool state. Formal machinery differs:
+VeriGuard verifies generated policy code offline with Nagini, Agent-C discharges temporal constraints with
+an SMT solver at each step and reuses solver state through incremental solving, and Agent Behavioral
+Contracts proves drift bounds analytically. None of the five papers reports selecting which constraints to
+re-verify from a dependency analysis of the proposed action, or reusing earlier verification results for the
+constraints an action cannot affect. Uncertainty in semantic judgments is acknowledged by VeriGuard,
+Agent Behavioral Contracts, and Policies on Paths, but none of them makes enforcement depend on calibrated
+confidence or escalates on it. Recovery is the most common shared element: AgentSpec, VeriGuard, and Agent
+Behavioral Contracts ask the agent to correct or replan, and Agent-C constrains generation so that only a
+compliant alternative is produced.
+
+StateGuard's contribution is therefore narrower than any single row of the table suggests. It preserves
+formally specified invariants as the execution state changes by re-verifying only the invariants reachable
+from a conservative state delta, and it keeps an explicit boundary between probabilistic semantic evidence
+and verified properties: classifier and LLM outputs only restrict the admissible values of predicates, and an
+unresolved value forces verification under every interpretation. We show that the incremental decision equals
+full re-verification under six stated conditions (Theorem~1), and we measure where the saving disappears
+(Fig.~\ref{fig:scalability}). We do not claim stronger attack resistance than the compared systems: they were
+evaluated on different benchmarks and agents, and a matched comparison is left to future work. Agent-C is
+the closest prior work on the formal side; the two differ in what is reused across steps (solver state in
+Agent-C, per-invariant verification status selected through a dependency graph here) and in whether
+semantic uncertainty enters the verification problem.

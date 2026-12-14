@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Verification cost per step (RQ2, H2)}
+\label{tab:cost}
+\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Steps & Invariants & Full (ms) & Incremental (ms) & LR \\
+\midrule
+All steps & 137.7 / 0.62 & 71.7 [71.3, 72.1] & 0.08 [0.06, 0.09] & 98.5\% \\
+State-changing only & 137.7 / 1.87 & 71.9 [71.0, 72.6] & 2.65 [2.39, 2.82] & 95.7\% \\
+Workspace & 184.0 / 0.63 & 73.3 [73.0, 74.1] & 0.09 [0.08, 0.09] & 98.9\% \\
+Banking & 20.0 / 0.61 & 7.7 [7.6, 7.8] & 0.01 [0.01, 0.01] & 89.6\% \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize Benign AgentDojo tasks, 585 steps. Invariants: mean checked per step, full / incremental. Times: median [95\% bootstrap CI]. LR: latency reduction from total time. 67\% of steps affected no invariant.}
+\end{table}

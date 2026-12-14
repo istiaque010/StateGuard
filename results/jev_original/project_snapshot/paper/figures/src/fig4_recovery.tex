@@ -1,0 +1,51 @@
+% Fig. 4: Assurance-preserving dynamic recovery, as a sequence diagram (single column).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{for}{HTML}{E3EEFB}
+\definecolor{sem}{HTML}{FBF0DB}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=3.5pt]},
+  head/.style={draw, rounded corners=1.2pt, fill=white, minimum width=15mm, minimum height=5mm, align=center, font=\scriptsize\bfseries},
+  msg/.style={->, thick, draw=black!85},
+  ret/.style={->, densely dashed, draw=black!70},
+  act/.style={draw, fill=for, rounded corners=1pt, inner sep=1.6pt, align=flush left, text width=#1},
+  act/.default=33mm,
+  note/.style={font=\scriptsize\itshape, text=black!70, align=center},
+]
+\def\xA{0} \def\xS{27mm} \def\xE{60mm} \def\xU{80mm}
+\def\top{0} \def\bot{-94mm}
+\node[head] (A) at (\xA, \top) {Agent};
+\node[head, fill=for] (S) at (\xS, \top) {StateGuard};
+\node[head] (E) at (\xE, \top) {Environment};
+\node[head] (U) at (\xU, \top) {User};
+\foreach \x/\n in {\xA/A, \xS/S, \xE/E, \xU/U} \draw[black!35] (\n.south) -- (\x, \bot);
+
+% 1: first proposal
+\draw[msg] (\xA, -8mm) -- node[above]{$a_t$} (\xS, -8mm);
+\node[act, anchor=north west] at (\xS+1.5mm, -9mm) {$E^*_t$, $\hat{\Delta}_t$, $A_t$;\ $V_t=$ FAIL\\violated: $C_t=\{\textit{P\_PAYEE}\}$};
+\draw[ret] (\xS, -19mm) -- node[above, align=center]{\textsc{Recover}($C_t$): rule text,\\\textit{not executed}} (\xA, -19mm);
+
+% 2: replanning
+\node[draw, fill=sem, rounded corners=1pt, inner sep=1.6pt, align=center, text width=19mm, anchor=north] at (\xA, -22mm) {replan:\\alternative $a'_t$};
+\draw[msg] (\xA, -33mm) -- node[above]{$a'_t$ (a new action)} (\xS, -33mm);
+\node[act=36mm, anchor=north west] (re) at (\xS+1.5mm, -34mm) {\textbf{re-established, not inherited:}\\
+1.\ invalidate evidence whose context changed; reassess $E'_t$ (escalate if unsure)\\
+2.\ recompute $\hat{\Delta}'_t$ and $A'_t$\\
+3.\ verify $A'_t$ over $\mathrm{Post}(S_t,a'_t)$};
+
+% 3a: PASS path
+\node[note, anchor=west] at (\xA-1mm, -55.5mm) {if $V'_t=$ PASS:};
+\draw[msg] (\xS, -59mm) -- node[above]{execute $a'_t$} (\xE, -59mm);
+\draw[ret] (\xE, -63mm) -- node[above]{observed $S_{t+1}$} (\xS, -63mm);
+\node[act=20mm, anchor=north west, font=\scriptsize] at (\xS+1.5mm, -64.5mm) {reconcile; update cache};
+\draw[ret] (\xS, -72mm) -- node[above]{result} (\xA, -72mm);
+
+% 3b: UNKNOWN path
+\node[note, anchor=west] at (\xA-1mm, -77mm) {if $V'_t=$ UNKNOWN:};
+\draw[msg] (\xS, -80.5mm) -- node[above, pos=0.62]{confirmation request} (\xU, -80.5mm);
+\draw[ret] (\xU, -85mm) -- node[above, pos=0.38]{approve / decline} (\xS, -85mm);
+\node[note, anchor=north] at (\xS+13mm, -86.5mm) {no answer: conservative halt};
+\end{tikzpicture}
+\end{document}

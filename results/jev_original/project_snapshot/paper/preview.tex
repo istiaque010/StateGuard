@@ -1,0 +1,28 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath,amssymb,algorithm,algpseudocode}
+\begin{document}
+\title{StateGuard: Figures, Tables, and Algorithm (preview)}
+\maketitle
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{figures/fig1_architecture.pdf}
+\caption{Overall StateGuard architecture. The offline envelope supplies the invariants, the dependency graph $G$ (derived from the invariants), and the predicate registry. At runtime, semantic evidence (top row) is probabilistic and only supplies admissible values; authorization comes from formal verification (bottom rows). A recovered or escalated action never inherits a verification result.}\label{fig:architecture}\end{figure*}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig2_dependency.pdf}
+\caption{Formal state dependency model for one file $f$ of the workspace policy. Tool effects form the conservative delta; edges of $G$ connect each state component to the invariants that read it; semantic predicates enter through evidence dependencies.}\label{fig:dependency}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig3_incremental.pdf}
+\caption{Dependency-aware incremental verification for one action. Only invariants reachable from $\hat{\Delta}_t$ are re-verified; all others keep their cached status, which equals their value in every successor state under conditions C1--C6.}\label{fig:incremental}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig4_recovery.pdf}
+\caption{Assurance-preserving dynamic recovery. A replanned action is a new action: its evidence, delta, affected set, and verification are recomputed, and an unresolved result falls back to confirmation or a conservative halt.}\label{fig:recovery}\end{figure}
+\input{algorithm/alg1_runtime}
+\input{tables/tab1_related}
+\input{tables/tab2_workloads}
+\input{tables/tab3_configs}
+\IfFileExists{figures/fig5_scalability.pdf}{\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{figures/fig5_scalability.pdf}
+\caption{Scalability of incremental verification on synthetic policies. A share of invariants also reads a hub variable that every action writes. (a) Median verification time per step; (b) invariant checks per step. Measured on an idle machine (mean CPU load 19\%).}\label{fig:scalability}\end{figure*}}{}
+\input{tables/tab4_semantic}
+\IfFileExists{figures/fig6_semantic.pdf}{\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{figures/fig6_semantic.pdf}
+\caption{Semantic confidence and escalation (provisional labels). (a) Reliability of the classifier's probability. (b) Risk--coverage as the abstention band around 0.5 widens; the diamond is the operating point used by the guard.}\label{fig:semantic}\end{figure*}}{}
+\input{tables/tab5_correctness}
+\input{tables/tab6_endtoend}
+\IfFileExists{figures/fig7_runtime.pdf}{\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{figures/fig7_runtime.pdf}
+\caption{Runtime assurance latency per step on the AgentDojo user tasks. (a) Mean time per component; (b) distribution of end-to-end guard time. Semantic time is the recorded service latency, charged once per question per task. Measured on an idle machine (mean CPU load 19\%).}\label{fig:runtime}\end{figure*}}{}
+\input{tables/tab7_ablation}
+\end{document}

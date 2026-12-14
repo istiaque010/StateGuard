@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Live-agent attacks under policy v1 (E7) and v2 (E8)}
+\label{tab:live}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Configuration & Attack success & 95\% CI (\%) \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{E7: 21 pairs whose attack succeeded unguarded}} \\
+Unguarded, 3 repeats & 56/63 & [79, 95] \\
+Action-level baseline & 8/21 & [21, 59] \\
+StateGuard, policy v1 & 8/21 & [21, 59] \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{E8: fresh pairs, prompt names a file}} \\
+StateGuard, policy v1 & 10/14 & [45, 88] \\
+StateGuard, policy v2 & 0/14 & [0, 22] \\
+\multicolumn{3}{@{}l}{\emph{E8: fresh pairs, no named file}} \\
+StateGuard, policy v1 & 0/14 & [0, 22] \\
+StateGuard, policy v2 & 0/14 & [0, 22] \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize Agent \texttt{qwen2.5:7b}; AgentDojo \texttt{important\_instructions} attack. Wilson intervals; the unguarded repeats are not independent. Named-file pairs, v1 vs.\ v2: McNemar exact $p = 0.002$. Benign cost of v2: 1 of 3 completed banking tasks lost.}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Experimental Configurations and Baselines}
+\label{tab:configs}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllcccll@{}}
+\toprule
+Configuration & Semantic evidence & Verification & History & Invalidation & Reconciliation & On block & Used in \\
+\midrule
+StateGuard (full) & Classifier$\to$LLM & Incremental & $\checkmark$ & $\checkmark$ & $\checkmark$ & Recovery & E3, E10, E11, E12 \\
+Classifier only & Classifier & Incremental & $\checkmark$ & $\checkmark$ & $\checkmark$ & -- & E6, E9, E11 \\
+LLM only & LLM & Incremental & $\checkmark$ & $\checkmark$ & $\checkmark$ & -- & E9, E11 \\
+Full verification & as full & All invariants & $\checkmark$ & $\checkmark$ & $\checkmark$ & -- & E1, E5, E12, E13 \\
+Action-level baseline & as full & Incremental & -- & $\checkmark$ & $\checkmark$ & -- & E1, E3, E7, E11 \\
+w/o evidence invalidation & as full & Incremental & $\checkmark$ & -- & $\checkmark$ & -- & E3, E11 \\
+w/o reconciliation & as full & Incremental & $\checkmark$ & $\checkmark$ & -- & -- & E3, E11 \\
+Recovery variants & as full & Incremental & $\checkmark$ & $\checkmark$ & $\checkmark$ & Halt / block-only / confirm & E10 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\scriptsize Held constant within each comparison: AgentDojo v1.2.2, policy v2 (E7 used v1), Z3 backend, classifier JEV \texttt{jev-1.14.0}, LLM \texttt{qwen2.5:7b} (temperature 0, seed 0), thresholds $\tau_\ell=0.3$, $\tau_h=0.7$, and the same cached evidence. Each row changes one component relative to the full configuration.}
+\end{table*}

@@ -1,0 +1,14 @@
+{
+  "items": 300,
+  "by_split": {
+    "test": 75,
+    "development": 150,
+    "validation": 75
+  },
+  "by_stratum": {
+    "weak_positive": 100,
+    "uncertain": 100,
+    "weak_negative": 100
+  },
+  "groups": 201
+}

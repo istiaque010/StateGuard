@@ -1,0 +1,24 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\begin{document}
+\title{StateGuard: Tables and Figures (preview)}
+\maketitle
+\input{tables/tab_experiments}
+\input{tables/tab_soundness}
+\input{tables/tab_cost}
+\input{tables/tab_semantic}
+\input{tables/tab_scenarios}
+\input{tables/tab_live}
+\input{tables/tab_hypotheses}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig_latency.pdf}
+\caption{Median verification time per step, full vs.\ incremental (log scale, 95\% CI). Labels give the latency reduction.}\label{fig:latency}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig_hub.pdf}
+\caption{Latency reduction as more invariants read a hub variable that every action writes (synthetic).}\label{fig:hub}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig_semantic_latency.pdf}
+\caption{Latency distribution per question for the semantic classifier, the LLM, and the hybrid (300 items).}\label{fig:semlat}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig_scenarios.pdf}
+\caption{Authored multi-step scenarios: unsafe steps executed and safe steps blocked, with Wilson 95\% CIs.}\label{fig:scenarios}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figures/fig_fix.pdf}
+\caption{Live-agent attack success on fresh pairs under policy v1 and v2 (Wilson 95\% CI).}\label{fig:fix}\end{figure}
+\end{document}

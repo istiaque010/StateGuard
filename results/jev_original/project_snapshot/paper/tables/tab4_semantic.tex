@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Semantic Assessment Performance (Provisional Labels)}
+\label{tab:semantic}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & $n$ & Acc. & Prec. & Rec. & Macro-F1 & ECE & Escal. \\
+\midrule
+Classifier (JEV) & 209 & 0.73 & 0.25 & 0.90 & 0.61 & 0.20 & -- \\
+LLM & 209 & 0.73 & 0.26 & 0.95 & 0.62 & -- & -- \\
+Hybrid & 209 & 0.79 & 0.31 & 0.90 & 0.66 & -- & 16\% \\
+Classifier, resolved only & 175 & 0.85 & 0.37 & 0.88 & 0.72 & -- & -- \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize PROVISIONAL: 209 items on which both annotators agreed (20 violations); annotator independence is unconfirmed, so these are not validated accuracy results. Positive class: violation; an unresolved classifier answer counts as a violation because the guard stops on it. ECE: 10 equal-width bins on the classifier probability; the LLM returns a label only. Escal.: share of items escalated from the classifier to the LLM at the operating point $(\tau_\ell,\tau_h)=(0.3,0.7)$.}
+\end{table}

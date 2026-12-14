@@ -1,0 +1,19 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Annotators' private answer key
+**/PRIVATE_key*
+
+# Raw third-party data (download as described in README.md)
+data/raw/
+
+# OS files
+Thumbs.db
+.DS_Store

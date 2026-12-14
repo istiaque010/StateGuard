@@ -1,0 +1,24 @@
+snapshot intact
+original results unchanged
+== pilot 14:03:30
+   pilot exit=0 14:04:14
+== e6_replay 14:04:15
+   e6_replay exit=0 14:17:01
+== e6_latency 14:17:01
+   e6_latency exit=0 14:18:29
+== e9 14:18:29
+   e9 exit=0 14:20:02
+== e11 14:20:02
+   e11 exit=0 15:02:52
+== e12 15:02:52
+   e12 exit=0 15:05:24
+== e7 15:05:24
+   e7 exit=0 15:22:39
+== e8 15:22:39
+   e8 exit=0 15:38:26
+== e10 15:38:26
+   e10 exit=0 16:44:46
+comparative exit=0
+snapshot intact
+original results unchanged
+finished

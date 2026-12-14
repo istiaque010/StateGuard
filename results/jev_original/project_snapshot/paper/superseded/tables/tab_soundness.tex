@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Incremental vs.\ full verification (RQ1, H1)}
+\label{tab:soundness}
+\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Check & Steps & Disagreements \\
+\midrule
+E1: AgentDojo attack pairs & 3,923 & 0 \\
+E2: random fuzzing, all 35 tools & 1,200 & 0 \\
+E7: live agent (policy v1) & 365 & 0 \\
+E8: live agent (policy v2) & 354 & 0 \\
+\midrule
+\multicolumn{3}{@{}l}{\emph{Condition broken on purpose (E4)}} \\
+One dependency edge removed & \multicolumn{2}{r}{20 of 61 faults unsafe} \\
+One tool effect removed & \multicolumn{2}{r}{18 of 18 flagged} \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize ``Unsafe'': the fault let an action run that full verification blocks (40 steps). ``Flagged'': detected by post-execution reconciliation, among faults whose tool ran.}
+\end{table}

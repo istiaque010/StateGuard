@@ -1,0 +1,124 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(preview.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/ieeetran\IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def)
+)) (C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty))
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty))
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty))
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty))
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algpseudoco
+de.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algorithmic
+x.sty
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def) (preview.aux)
+-- Lines per column: 58 (exact).
+
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-ba
+se.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cf
+g))
+
+LaTeX Warning: No \author given.
+
+
+LaTeX Warning: No \author given.
+
+
+LaTeX Warning: No \author given.
+
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
+(algorithm/alg1_runtime.tex) (tables/tab1_related.tex
+
+LaTeX Warning: Citation `agentspec' on page 1 undefined on input line 23.
+
+
+LaTeX Warning: Citation `veriguard' on page 1 undefined on input line 23.
+
+
+LaTeX Warning: Citation `abc' on page 1 undefined on input line 23.
+
+
+LaTeX Warning: Citation `agentc' on page 1 undefined on input line 23.
+
+
+LaTeX Warning: Citation `pop' on page 1 undefined on input line 23.
+
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd))
+(tables/tab2_workloads.tex) (tables/tab3_configs.tex) (tables/tab4_semantic.tex
+) (tables/tab5_correctness.tex) (tables/tab6_endtoend.tex)
+(tables/tab7_ablation.tex) [1{C:/Users/home/AppData/Local/MiKTeX/fonts/map/pdft
+ex/pdftex.map}{C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base
+/8r.enc}] [2 <./figures/fig1_architecture.pdf>] [3 <./figures/fig2_dependency.p
+df> <./figures/fig3_incremental.pdf> <./figures/fig4_recovery.pdf>] [4 <./figur
+es/fig5_scalability.pdf> <./figures/fig6_semantic.pdf>] [5 <./figures/fig7_runt
+ime.pdf>] (preview.aux)
+
+LaTeX Warning: There were undefined references.
+
+ )<C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/NewTXMI
+5.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/newtx/New
+TXMI7.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfo
+nts/cmextra/cmex8.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmmi5.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/home/AppData/Local/Programs/MiKTe
+X/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/home/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/home/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/home/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/home/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/h
+ome/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/
+Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.p
+fb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmsy7.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfo
+nts/cm/cmsy8.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/publi
+c/amsfonts/symbols/msam10.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/font
+s/type1/public/newtx/txexs.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/fon
+ts/type1/public/newtx/txmiaX.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/f
+onts/type1/public/newtx/txsys.pfb><C:/Users/home/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/txfonts/txtt.pfb><C:/Users/home/AppData/Local/Programs/MiKTe
+X/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/home/AppData/Local/Programs/MiKT
+eX/fonts/type1/urw/courier/ucrro8a.pfb><C:/Users/home/AppData/Local/Programs/Mi
+KTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/home/AppData/Local/Programs/MiK
+TeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/home/AppData/Local/Programs/MiKT
+eX/fonts/type1/urw/times/utmri8a.pfb><C:/Users/home/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/newtx/ztmb.pfb><C:/Users/home/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/newtx/ztmr.pfb><C:/Users/home/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/newtx/ztmri.pfb>
+Output written on preview.pdf (5 pages, 579712 bytes).
+Transcript written on preview.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

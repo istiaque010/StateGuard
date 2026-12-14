@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Comparison with Existing Agent Assurance Approaches}
+\label{tab:related}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Criterion & AS & VG & ABC & AC & PoP\textsuperscript{a} & SG \\
+\midrule
+Runtime policy enforcement & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+Formal safety verification & -- & $\bullet$ & $\circ$ & $\bullet$ & -- & $\bullet$ \\
+Stateful execution modeling & $\circ$ & -- & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+History-aware policy evaluation & $\circ$ & -- & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ \\
+Dependency-aware invariant selection & -- & -- & -- & -- & $\circ$ & $\bullet$ \\
+Incremental formal verification & -- & -- & $\circ$ & $\circ$ & -- & $\bullet$ \\
+Semantic uncertainty management & -- & $\circ$ & $\circ$ & -- & $\circ$ & $\bullet$ \\
+Confidence-aware escalation & -- & -- & -- & -- & -- & $\bullet$ \\
+Assurance-preserving recovery & $\circ$ & $\circ$ & $\circ$ & $\bullet$ & -- & $\bullet$ \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize $\bullet$ supported; $\circ$ partial; -- not reported in the paper (absence of evidence, not demonstrated absence). AS: AgentSpec~\cite{agentspec}; VG: VeriGuard~\cite{veriguard}; ABC: Agent Behavioral Contracts~\cite{abc}; AC: Agent-C~\cite{agentc}; PoP: Policies on Paths~\cite{pop}; SG: StateGuard (this work). \textsuperscript{a}Conceptual framework without implementation or evaluation. Ratings are from the primary papers; quoted evidence for each cell is in \texttt{data/related\_work.json}. StateGuard's recovery is rated from E10.}
+\end{table}

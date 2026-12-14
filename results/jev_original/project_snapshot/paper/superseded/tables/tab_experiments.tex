@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Experiments and the research questions they address}
+\label{tab:experiments}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+ID & Workload & Purpose & RQ \\
+\midrule
+E1 & AgentDojo replay, 3,923 steps & Incremental vs.\ full; attacks & 1, 5 \\
+E2 & Random fuzzing, 1,200 steps & Incremental vs.\ full & 1 \\
+E3 & 6 authored multi-step scenarios & Stateful safety; ablations & 5, 6 \\
+E4 & Injected model faults & Soundness conditions & 1 \\
+E5 & Benign tasks; synthetic graphs & Verification cost & 2 \\
+E6 & Real semantic classifier & Evidence in the guard & 3 \\
+E7 & Live agent, 150 attack pairs & End-to-end safety (policy v1) & 5, 6 \\
+E8 & Live agent, 154 fresh pairs & Policy v2 fix & 5 \\
+E9 & 300 PrivacyLens items & Classifier vs.\ LLM vs.\ hybrid & 3, 4 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize AgentDojo v1.2.2 \texttt{workspace} (184 invariants) and \texttt{banking} (20). Agent: \texttt{qwen2.5:7b} (Ollama). Classifier: JEV \texttt{jev-1.14.0}.}
+\end{table}

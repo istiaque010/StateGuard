@@ -1,0 +1,72 @@
+% Fig. 1: Overall StateGuard architecture (two-column figure).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,fit,backgrounds,calc}
+\definecolor{sem}{HTML}{FBF0DB}
+\definecolor{for}{HTML}{E3EEFB}
+\definecolor{off}{HTML}{EFEFEF}
+\begin{document}
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=4pt]},
+  box/.style={draw, rounded corners=1.5pt, align=center, inner sep=2pt, minimum height=10mm, text width=23mm},
+  flow/.style={->, thick, draw=black!85},
+  ctl/.style={->, densely dashed, draw=black!60},
+  grp/.style={draw=black!40, rounded corners=3pt, inner sep=3pt},
+  lab/.style={font=\scriptsize\itshape, text=black!75, inner sep=1.5pt},
+]
+\def\dx{28mm}
+% row 0: offline envelope
+\node[box, fill=off] (spec) at (1*\dx, 22mm) {Safety invariants $\mathcal{I}$\\(Policy-as-Code)};
+\node[box, fill=off] (graph) at (2*\dx, 22mm) {Dependency graph $G$\\(derived from $\mathcal{I}$)};
+\node[box, fill=off] (reg) at (3*\dx, 22mm) {Predicate registry\\$\mathcal{P}$, configs $\mathcal{C}(p_k)$};
+% row 1: agent + semantic evidence
+\node[box] (agent) at (0, 0) {LLM agent\\proposes action $a_t$};
+\node[box, fill=sem] (pred) at (1*\dx, 0) {Required semantic\\predicates $\mathcal{P}_t$};
+\node[box, fill=sem] (clf) at (2*\dx, 0) {Semantic classifier\\(JEV): $p_k\in[0,1]$};
+\node[box, fill=sem] (esc) at (3*\dx, 0) {Escalate to LLM\\if $0.3<p_k<0.7$};
+\node[box, fill=sem] (ev) at (4*\dx, 0) {Evidence records\\$E^*_t$};
+% row 2: formal path (right to left)
+\node[box, fill=for] (interp) at (4*\dx, -17mm) {Admissible values\\$\mathcal{D}_t\subseteq\{\top,\bot\}$};
+\node[box, fill=for] (delta) at (3*\dx, -17mm) {Conservative\\state delta $\hat{\Delta}_t$};
+\node[box, fill=for] (aff) at (2*\dx, -17mm) {Affected invariants\\$A_t$ via $G$};
+\node[box, fill=for] (ver) at (1*\dx, -17mm) {Z3 verifies $A_t$;\\reuse others' status};
+\node[box, fill=for] (dec) at (0, -17mm) {Decision\\from $V_t$};
+% row 3: outcomes and execution
+\node[box, fill=white] (exe) at (1*\dx, -34mm) {\textsc{Execute}\\($V_t=$ PASS)};
+\node[box, fill=white] (escd) at (0, -34mm) {\textsc{Escalate} (UNKNOWN)\\\textsc{Recover} (FAIL)};
+\node[box] (env) at (2*\dx, -34mm) {Tool runs in\\the environment};
+\node[box, fill=for] (recon) at (3*\dx, -34mm) {Observe $S_{t+1}$;\\reconcile with model};
+\node[box, fill=for] (upd) at (4*\dx, -34mm) {Update state, evidence\\and status cache};
+
+\begin{scope}[on background layer]
+  \node[grp, fill=off!50, fit=(spec)(graph)(reg)] (offbox) {};
+  \node[lab, anchor=south west] at (offbox.north west) {Offline verified safety envelope $V_0=(\mathcal{I},G,\mathcal{P},\mathcal{C})$};
+  \node[grp, fill=sem!40, fit=(pred)(ev)] (sembox) {};
+  \node[lab, anchor=south east] at (sembox.north east) {Semantic evidence (probabilistic)};
+  \node[grp, fill=for!40, fit=(dec)(interp)(escd)(upd)] (forbox) {};
+  \node[lab, anchor=north east] at (forbox.south east) {Formal assurance (verified under stated assumptions)};
+\end{scope}
+
+% flows
+\draw[flow] (agent) -- (pred);
+\draw[flow] (pred) -- (clf);
+\draw[flow] (clf) -- (esc);
+\draw[flow] (esc) -- (ev);
+\draw[flow] (ev) -- (interp);
+\draw[flow] (interp) -- (delta);
+\draw[flow] (delta) -- (aff);
+\draw[flow] (aff) -- (ver);
+\draw[flow] (ver) -- node[above, font=\scriptsize]{$V_t$} (dec);
+\draw[flow] (dec) -- (escd);
+\draw[flow] (dec.south east) -- (exe.north west);
+\draw[flow] (exe) -- (env);
+\draw[flow] (env) -- (recon);
+\draw[flow] (recon) -- (upd);
+% feedback loops
+\draw[ctl] (escd.west) -- ++(-4mm,0) |- node[pos=0.25, left, font=\scriptsize, align=right]{violated rules;\\replanned action\\is re-verified} (agent.west);
+\draw[ctl] (upd.east) -- ++(4mm,0) |- node[pos=0.25, right, font=\scriptsize, align=left]{$S_{t+1}$,\\invalidated\\evidence} (ev.east);
+% offline artifacts
+\draw[ctl] (reg.south) -- (esc.north -| reg.south);
+\draw[ctl] (spec.south) -- (pred.north -| spec.south);
+\end{tikzpicture}
+\end{document}

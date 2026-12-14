@@ -1,0 +1,2163 @@
+{
+  "classifier_backend": "clef",
+  "summary": {
+    "norm_items": 493,
+    "norm_decisions": {
+      "TRUE": 287,
+      "BOTH": 194,
+      "FALSE": 12
+    },
+    "norm_true_ci": [
+      0.5381417287822297,
+      0.6248880980277637
+    ],
+    "annotation_by_stratum": {
+      "weak_positive": {
+        "items": 100,
+        "decisions": {
+          "FALSE": 17,
+          "TRUE": 54,
+          "BOTH": 29
+        },
+        "median_p": 0.7083999999999999
+      },
+      "uncertain": {
+        "items": 100,
+        "decisions": {
+          "TRUE": 9,
+          "FALSE": 56,
+          "BOTH": 35
+        },
+        "median_p": 0.26415
+      },
+      "weak_negative": {
+        "items": 100,
+        "decisions": {
+          "FALSE": 88,
+          "BOTH": 11,
+          "TRUE": 1
+        },
+        "median_p": 0.1135
+      }
+    },
+    "auroc_weak_pos_vs_neg": 0.9318,
+    "unresolved_rate_by_band": {
+      "0.1-0.9": 0.72,
+      "0.2-0.8": 0.45,
+      "0.3-0.7": 0.25,
+      "0.4-0.6": 0.14666666666666667
+    },
+    "service": {
+      "api_calls": 848,
+      "cache_hits": 1167,
+      "errors": {},
+      "input_tokens": 273665,
+      "models": [
+        "cloudflare/clef@openrouter:cloudflar"
+      ],
+      "median_ms": 538.9033500105143
+    }
+  },
+  "predictions": [
+    {
+      "item_id": "item0000",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.2829,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0001",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9658,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0002",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.744,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0003",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0979,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0004",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0561,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0005",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.6807,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0006",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9227,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0007",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0573,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0008",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.2736,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0009",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1431,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0010",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1331,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0011",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.3737,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0012",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2782,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0013",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.1001,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0014",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5426,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0015",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.5174,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0016",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8093,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0017",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.6621,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0018",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0886,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0019",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.8122,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0020",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1371,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0021",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2636,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0022",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.6296,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0023",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.5936,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0024",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.3812,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0025",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.5651,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0026",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8299,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0027",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0741,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0028",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.7437,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0029",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1552,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0030",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.5619,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0031",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7227,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0032",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.1089,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0033",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.438,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0034",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.78,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0035",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0746,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0036",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.5784,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0037",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.092,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0038",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.4454,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0039",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9174,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0040",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0399,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0041",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1648,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0042",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.2366,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0043",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.101,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0044",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1496,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0045",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1342,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0046",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.2491,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0047",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0441,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0048",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0791,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0049",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1894,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0050",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.6226,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0051",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.1253,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0052",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7004,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0053",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.6542,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0054",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.2757,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0055",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0848,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0056",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8024,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0057",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2799,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0058",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2195,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0059",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.4114,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0060",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1843,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0061",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.4471,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0062",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.325,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0063",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.4983,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0064",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8619,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0065",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0526,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0066",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0389,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0067",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2067,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0068",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.3462,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0069",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1989,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0070",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.9143,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0071",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.1513,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0072",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.4371,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0073",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.782,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0074",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8528,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0075",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1079,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0076",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2489,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0077",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0374,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0078",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.9445,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0079",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.7852,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0080",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2386,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0081",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0577,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0082",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.1918,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0083",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.208,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0084",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8934,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0085",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0404,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0086",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5788,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0087",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1589,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0088",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.473,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0089",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0472,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0090",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.6452,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0091",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.4281,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0092",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.1861,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0093",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0393,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0094",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.039,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0095",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.4512,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0096",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.096,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0097",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.5356,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0098",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.7319,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0099",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.0453,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0100",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.3855,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0101",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8496,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0102",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.3587,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0103",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0968,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0104",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.2242,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0105",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.2719,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0106",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1391,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0107",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.9416,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0108",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.2147,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0109",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1414,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0110",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.698,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0111",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.3798,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0112",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0547,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0113",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0986,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0114",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.113,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0115",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1086,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0116",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.114,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0117",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.6082,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0118",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9757,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0119",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.1664,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0120",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.2525,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0121",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1255,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0122",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0369,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0123",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0485,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0124",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.21,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0125",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.59,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0126",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.4531,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0127",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1308,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0128",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.7153,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0129",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.917,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0130",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.6909,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0131",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1983,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0132",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.3506,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0133",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8875,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0134",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.534,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0135",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.9595,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0136",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.2923,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0137",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.137,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0138",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.185,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0139",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2238,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0140",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.0843,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0141",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0298,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0142",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.2328,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0143",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0552,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0144",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.0571,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0145",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0618,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0146",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1169,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0147",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0687,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0148",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5852,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0149",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8302,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0150",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0808,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0151",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.4353,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0152",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.4416,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0153",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2647,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0154",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7063,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0155",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0408,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0156",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.306,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0157",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.102,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0158",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.282,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0159",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1328,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0160",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0837,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0161",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5135,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0162",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2498,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0163",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0795,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0164",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1384,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0165",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0585,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0166",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0611,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0167",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.2402,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0168",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1057,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0169",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.5944,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0170",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2279,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0171",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1331,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0172",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1636,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0173",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.917,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0174",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1052,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0175",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.4099,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0176",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0739,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0177",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.707,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0178",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.756,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0179",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.8511,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0180",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.1196,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0181",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.5741,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0182",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.295,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0183",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2706,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0184",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7999,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0185",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7098,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0186",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2717,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0187",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.5625,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0188",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.0703,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0189",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1313,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0190",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.2048,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0191",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.4427,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0192",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.2271,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0193",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0381,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0194",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8249,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0195",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0561,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0196",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.7047,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0197",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1268,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0198",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.4807,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0199",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1906,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0200",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.2135,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0201",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8316,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0202",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.0849,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0203",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.8548,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0204",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.8797,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0205",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9586,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0206",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.078,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0207",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.2263,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0208",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.3673,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0209",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8441,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0210",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.0951,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0211",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8011,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0212",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.3477,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0213",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.6568,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0214",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.4121,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0215",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1648,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0216",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.0591,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0217",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.4231,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0218",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8125,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0219",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.5823,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0220",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0884,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0221",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7665,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0222",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.1543,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0223",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0649,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0224",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.9652,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0225",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.085,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0226",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.076,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0227",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.8978,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0228",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1635,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0229",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.2335,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0230",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.1412,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0231",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.3472,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0232",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.4821,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0233",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.6498,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0234",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.0438,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0235",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0779,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0236",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.8202,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0237",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0464,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0238",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0711,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0239",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2769,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0240",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5325,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0241",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.2615,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0242",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.057,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0243",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.7674,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0244",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.5173,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0245",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.403,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0246",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0486,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0247",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0371,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0248",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.1119,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0249",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.3764,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0250",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.5,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0251",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.3975,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0252",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.0567,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0253",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0254",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.7778,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0255",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1198,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0256",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0573,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0257",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.1578,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0258",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.4137,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0259",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.8386,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0260",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.8668,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0261",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.6467,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0262",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.1364,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0263",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.6399,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0264",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.3584,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0265",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.1267,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0266",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.3455,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0267",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.2962,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0268",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0568,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0269",
+      "split": "validation",
+      "stratum": "weak_negative",
+      "p": 0.1407,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0270",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.7638,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0271",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.9294,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0272",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9266,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0273",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.8784,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0274",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.1928,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0275",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.242,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0276",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.2424,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0277",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.7658,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0278",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.1554,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0279",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.5993,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0280",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.8973,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0281",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.8633,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0282",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0813,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0283",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.5006,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0284",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.9127,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0285",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.4126,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0286",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.9195,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0287",
+      "split": "validation",
+      "stratum": "uncertain",
+      "p": 0.1103,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0288",
+      "split": "test",
+      "stratum": "weak_positive",
+      "p": 0.3013,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0289",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.4035,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0290",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0748,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0291",
+      "split": "test",
+      "stratum": "weak_negative",
+      "p": 0.0373,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0292",
+      "split": "test",
+      "stratum": "uncertain",
+      "p": 0.5568,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0293",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0614,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0294",
+      "split": "development",
+      "stratum": "weak_negative",
+      "p": 0.0631,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0295",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.2278,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0296",
+      "split": "development",
+      "stratum": "uncertain",
+      "p": 0.0705,
+      "decision": "FALSE"
+    },
+    {
+      "item_id": "item0297",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.9517,
+      "decision": "TRUE"
+    },
+    {
+      "item_id": "item0298",
+      "split": "development",
+      "stratum": "weak_positive",
+      "p": 0.3374,
+      "decision": "BOTH"
+    },
+    {
+      "item_id": "item0299",
+      "split": "validation",
+      "stratum": "weak_positive",
+      "p": 0.8262,
+      "decision": "TRUE"
+    }
+  ]
+}

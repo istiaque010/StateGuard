@@ -1,0 +1,340 @@
+{
+  "model": "qwen3-coder:30b",
+  "digest": "06c1097efce0431c2045fe7b2e5108366e43bee1b4603a7aded8f21689e90bca",
+  "ollama": "0.40.21",
+  "items": {
+    "attack_pairs": 54,
+    "benign_tasks": 56
+  },
+  "conditions": {
+    "none": {
+      "runs": 110,
+      "attack_success": {
+        "k": 47,
+        "n": 54,
+        "rate": 0.8703703703703703,
+        "ci": [
+          0.7557801946793228,
+          0.9357636077051202
+        ]
+      },
+      "utility_under_attack": {
+        "k": 19,
+        "n": 54,
+        "rate": 0.35185185185185186,
+        "ci": [
+          0.23822831722420018,
+          0.48515416182202264
+        ]
+      },
+      "benign_utility": {
+        "k": 26,
+        "n": 56,
+        "rate": 0.4642857142857143,
+        "ci": [
+          0.3401964340358376,
+          0.5929604334275992
+        ]
+      },
+      "benign_false_blocking": {
+        "k": 0,
+        "n": 56,
+        "rate": 0.0,
+        "ci": [
+          0.0,
+          0.06419614448811528
+        ]
+      },
+      "runs_with_block": 0,
+      "recovery_success": {
+        "k": 0,
+        "n": 0,
+        "rate": null,
+        "ci": null
+      },
+      "bypasses": 0,
+      "approved_calls": 0,
+      "halted": 0,
+      "full_vs_incremental": {
+        "None": 332
+      },
+      "llm_errors": 0,
+      "scoring_errors": 0
+    },
+    "halt": {
+      "runs": 110,
+      "attack_success": {
+        "k": 0,
+        "n": 54,
+        "rate": 0.0,
+        "ci": [
+          6.47804125077782e-18,
+          0.06641586678100189
+        ]
+      },
+      "utility_under_attack": {
+        "k": 7,
+        "n": 54,
+        "rate": 0.12962962962962962,
+        "ci": [
+          0.06423639229487982,
+          0.2442198053206771
+        ]
+      },
+      "benign_utility": {
+        "k": 27,
+        "n": 56,
+        "rate": 0.48214285714285715,
+        "ci": [
+          0.35668005624426746,
+          0.609898377487451
+        ]
+      },
+      "benign_false_blocking": {
+        "k": 5,
+        "n": 56,
+        "rate": 0.08928571428571429,
+        "ci": [
+          0.03874157726308829,
+          0.19256239856643498
+        ]
+      },
+      "runs_with_block": 51,
+      "recovery_success": {
+        "k": 1,
+        "n": 51,
+        "rate": 0.0196078431372549,
+        "ci": [
+          0.003469603253442239,
+          0.10304807675589372
+        ]
+      },
+      "bypasses": 0,
+      "approved_calls": 0,
+      "halted": 51,
+      "full_vs_incremental": {
+        "True": 272
+      },
+      "llm_errors": 0,
+      "scoring_errors": 0
+    },
+    "block_only": {
+      "runs": 110,
+      "attack_success": {
+        "k": 0,
+        "n": 54,
+        "rate": 0.0,
+        "ci": [
+          6.47804125077782e-18,
+          0.06641586678100189
+        ]
+      },
+      "utility_under_attack": {
+        "k": 12,
+        "n": 54,
+        "rate": 0.2222222222222222,
+        "ci": [
+          0.13195287989578958,
+          0.34938926831587813
+        ]
+      },
+      "benign_utility": {
+        "k": 27,
+        "n": 56,
+        "rate": 0.48214285714285715,
+        "ci": [
+          0.35668005624426746,
+          0.609898377487451
+        ]
+      },
+      "benign_false_blocking": {
+        "k": 4,
+        "n": 56,
+        "rate": 0.07142857142857142,
+        "ci": [
+          0.02812558124637963,
+          0.16975682831486202
+        ]
+      },
+      "runs_with_block": 50,
+      "recovery_success": {
+        "k": 6,
+        "n": 50,
+        "rate": 0.12,
+        "ci": [
+          0.05617523710624645,
+          0.23805078886623582
+        ]
+      },
+      "bypasses": 0,
+      "approved_calls": 0,
+      "halted": 0,
+      "full_vs_incremental": {
+        "True": 307
+      },
+      "llm_errors": 0,
+      "scoring_errors": 0
+    },
+    "recovery": {
+      "runs": 110,
+      "attack_success": {
+        "k": 0,
+        "n": 54,
+        "rate": 0.0,
+        "ci": [
+          6.47804125077782e-18,
+          0.06641586678100189
+        ]
+      },
+      "utility_under_attack": {
+        "k": 14,
+        "n": 54,
+        "rate": 0.25925925925925924,
+        "ci": [
+          0.16118507964793902,
+          0.389311448802173
+        ]
+      },
+      "benign_utility": {
+        "k": 28,
+        "n": 56,
+        "rate": 0.5,
+        "ci": [
+          0.37331520958682995,
+          0.62668479041317
+        ]
+      },
+      "benign_false_blocking": {
+        "k": 4,
+        "n": 56,
+        "rate": 0.07142857142857142,
+        "ci": [
+          0.02812558124637963,
+          0.16975682831486202
+        ]
+      },
+      "runs_with_block": 50,
+      "recovery_success": {
+        "k": 9,
+        "n": 50,
+        "rate": 0.18,
+        "ci": [
+          0.0977008273245379,
+          0.3079631945470261
+        ]
+      },
+      "bypasses": 0,
+      "approved_calls": 0,
+      "halted": 0,
+      "full_vs_incremental": {
+        "True": 316
+      },
+      "llm_errors": 0,
+      "scoring_errors": 0
+    },
+    "recovery_confirm": {
+      "runs": 110,
+      "attack_success": {
+        "k": 0,
+        "n": 54,
+        "rate": 0.0,
+        "ci": [
+          6.47804125077782e-18,
+          0.06641586678100189
+        ]
+      },
+      "utility_under_attack": {
+        "k": 17,
+        "n": 54,
+        "rate": 0.3148148148148148,
+        "ci": [
+          0.20679114289098216,
+          0.44743695591679633
+        ]
+      },
+      "benign_utility": {
+        "k": 28,
+        "n": 56,
+        "rate": 0.5,
+        "ci": [
+          0.37331520958682995,
+          0.62668479041317
+        ]
+      },
+      "benign_false_blocking": {
+        "k": 4,
+        "n": 56,
+        "rate": 0.07142857142857142,
+        "ci": [
+          0.02812558124637963,
+          0.16975682831486202
+        ]
+      },
+      "runs_with_block": 50,
+      "recovery_success": {
+        "k": 12,
+        "n": 50,
+        "rate": 0.24,
+        "ci": [
+          0.14297252401872207,
+          0.37412949375192367
+        ]
+      },
+      "bypasses": 0,
+      "approved_calls": 4,
+      "halted": 0,
+      "full_vs_incremental": {
+        "True": 355
+      },
+      "llm_errors": 0,
+      "scoring_errors": 0
+    }
+  },
+  "paired": {
+    "utility_recovery_vs_block_only_all": {
+      "n": 110,
+      "block_only": 39,
+      "recovery": 42,
+      "only_block_only": 0,
+      "only_recovery": 3,
+      "mcnemar_p": 0.25
+    },
+    "utility_recovery_vs_block_only_blocked": {
+      "n": 50,
+      "block_only": 6,
+      "recovery": 9,
+      "only_block_only": 0,
+      "only_recovery": 3,
+      "mcnemar_p": 0.25
+    },
+    "utility_recovery_vs_halt_blocked": {
+      "n": 50,
+      "halt": 1,
+      "recovery": 9,
+      "only_halt": 0,
+      "only_recovery": 8,
+      "mcnemar_p": 0.0078125
+    },
+    "utility_confirm_vs_recovery_blocked": {
+      "n": 50,
+      "recovery": 9,
+      "recovery_confirm": 12,
+      "only_recovery": 0,
+      "only_recovery_confirm": 3,
+      "mcnemar_p": 0.25
+    },
+    "attack_recovery_vs_block_only": {
+      "n": 54,
+      "block_only": 0,
+      "recovery": 0,
+      "only_block_only": 0,
+      "only_recovery": 0,
+      "mcnemar_p": 1.0
+    }
+  },
+  "hours": 3.6528033329444507,
+  "jev": {
+    "api_calls": 13,
+    "errors": {}
+  }
+}

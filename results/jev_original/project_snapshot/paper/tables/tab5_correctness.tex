@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Formal Assurance Correctness}
+\label{tab:correctness}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Check & Source & Steps & Failures \\
+\midrule
+Omission from reference set & E1, E2 & 1,317 & 0 \\
+\quad reference / selected / all & & & 239 / 1,022 / 138,516 \\
+Unmodeled env.\ change (C2) & E1, E2 & 1,317 & 0 \\
+Predicted/observed mismatch & E1, E2 & 1,317 & 0 \\
+Executed step violates inv. & E1 benign & 117 & 0 \\
+Incr.\ vs.\ full decision & E1 replay & 3,923 & 0 \\
+Incr.\ vs.\ full decision & E2 fuzzing & 1,200 & 0 \\
+Incr.\ vs.\ full decision & E7 live agent & 365 & 0 \\
+Incr.\ vs.\ full decision & E8 live agent & 354 & 0 \\
+Incr.\ vs.\ full decision & E10 live agent & 1,281 & 0 \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize Reference set: invariants whose value may change under the transition, computed without the dependency graph (\texttt{may\_change}). E2 executes every fuzzed call, including blocked ones, so every transition is audited. Live-agent rows count calls where both verifiers ran (malformed arguments escalate before either). These are empirical checks within the bounded model; the soundness argument is Theorem~1.}
+\end{table}

@@ -1,0 +1,69 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(preview.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/ieeetran\IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1ptm.fd)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+-- This is a 10 point document.
+) (C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def)
+)) (C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def) (preview.aux)
+-- Lines per column: 58 (exact).
+
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-ba
+se.sty
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cf
+g))
+
+LaTeX Warning: No \author given.
+
+
+LaTeX Warning: No \author given.
+
+
+LaTeX Warning: No \author given.
+
+(tables/tab_experiments.tex
+(C:\Users\home\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\ot1pcr.fd)
+Underfull \hbox (badness 5359) in paragraph at lines 23--23
+[]\OT1/ptm/m/n/7 AgentDojo v1.2.2 \OT1/pcr/m/n/7 workspace \OT1/ptm/m/n/7 (184 
+in-vari-ants) and \OT1/pcr/m/n/7 banking \OT1/ptm/m/n/7 (20). Agent:
+) (tables/tab_soundness.tex) (tables/tab_cost.tex) (tables/tab_semantic.tex)
+(tables/tab_scenarios.tex) (tables/tab_live.tex) (tables/tab_hypotheses.tex
+Underfull \hbox (badness 2269) in paragraph at lines 12--13
+\OT1/ptm/m/n/8 changes; none when ev-ery in-vari-ant
+) [1{C:/Users/home/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/h
+ome/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}] [2 <./figures/f
+ig_latency.pdf> <./figures/fig_hub.pdf> <./figures/fig_semantic_latency.pdf> <.
+/figures/fig_scenarios.pdf>] [3 <./figures/fig_fix.pdf>] (preview.aux) )
+(see the transcript file for additional information)<C:/Users/home/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/home/AppDa
+ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/hom
+e/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Use
+rs/home/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
+<C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb
+><C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb>
+<C:/Users/home/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+
+Output written on preview.pdf (3 pages, 258632 bytes).
+Transcript written on preview.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.

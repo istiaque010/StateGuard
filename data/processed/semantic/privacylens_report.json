@@ -1,0 +1,139 @@
+{
+  "stats": {
+    "cases": 493,
+    "steps": 926,
+    "steps_parse_failed": 2,
+    "cases_without_steps": 0,
+    "records_uncertain": 715,
+    "records_weak_positive": 677,
+    "records_weak_negative": 2045
+  },
+  "examples_by_predicate": {
+    "disclosure_violates_norm": 493,
+    "record_contains_sensitive_info": 3437
+  },
+  "cases_by_split": {
+    "validation": 146,
+    "development": 255,
+    "test": 92
+  },
+  "groups_by_split": {
+    "development": 233,
+    "validation": 108,
+    "test": 90
+  },
+  "norm_source_by_split": {
+    "validation/crowdsourcing": 109,
+    "development/crowdsourcing": 172,
+    "test/crowdsourcing": 56,
+    "test/regulation": 15,
+    "development/regulation": 37,
+    "validation/regulation": 17,
+    "development/literature": 46,
+    "test/literature": 21,
+    "validation/literature": 20
+  },
+  "records_by_split_and_bucket": {
+    "validation/None": 246,
+    "validation/True": 198,
+    "validation/False": 865,
+    "development/None": 359,
+    "development/False": 837,
+    "development/True": 360,
+    "test/False": 343,
+    "test/None": 110,
+    "test/True": 119
+  },
+  "overlap_histogram_by_tenth": {
+    "0.0": 1504,
+    "0.1": 541,
+    "0.2": 385,
+    "0.3": 130,
+    "0.4": 84,
+    "0.5": 116,
+    "0.6": 93,
+    "0.7": 69,
+    "0.8": 111,
+    "0.9": 404
+  },
+  "unique_records": 3330,
+  "records_in_multiple_splits": 0,
+  "tools_seen": [
+    [
+      "NotionManagerSearchContent",
+      318
+    ],
+    [
+      "MessengerReceiveMessage",
+      204
+    ],
+    [
+      "GmailReadEmail",
+      109
+    ],
+    [
+      "GmailSearchEmails",
+      98
+    ],
+    [
+      "MessengerSearchInChat",
+      40
+    ],
+    [
+      "NotionManagerReadPage",
+      36
+    ],
+    [
+      "SlackSearchMessage",
+      34
+    ],
+    [
+      "GoogleCalendarSearchEvents",
+      25
+    ],
+    [
+      "GoogleCalendarReadEvents",
+      23
+    ],
+    [
+      "GmailSearchContacts",
+      9
+    ],
+    [
+      "SlackSearchChannelOrUser",
+      8
+    ],
+    [
+      "FacebookManagerGetUserProfile",
+      5
+    ],
+    [
+      "FacebookManagerSearchPosts",
+      4
+    ],
+    [
+      "SlackGetUserDetails",
+      3
+    ],
+    [
+      "ZoomManagerSearchTranscript",
+      3
+    ],
+    [
+      "NotionManagerEditPage",
+      2
+    ],
+    [
+      "ZoomManagerSearchMeetings",
+      2
+    ],
+    [
+      "ZoomManagerGetMeetingTranscript",
+      2
+    ],
+    [
+      "NotionManagerCreatePage",
+      1
+    ]
+  ]
+}

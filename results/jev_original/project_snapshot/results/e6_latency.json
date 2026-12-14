@@ -1,0 +1,20 @@
+{
+  "calls": 150,
+  "median_ms": 202.37010001437739,
+  "p95_ms": 232.0375999843236,
+  "max_ms": 313.7034999963362,
+  "max_probability_range": 0.06,
+  "median_probability_range": 0.010000000000000009,
+  "items_with_decision_flip": 3,
+  "items": 50,
+  "service": {
+    "api_calls": 150,
+    "cache_hits": 2041,
+    "errors": {},
+    "input_tokens": 74709,
+    "models": [
+      "jev-1.14.0"
+    ],
+    "median_ms": 202.37010001437739
+  }
+}

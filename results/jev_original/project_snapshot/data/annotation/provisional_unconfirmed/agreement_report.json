@@ -1,0 +1,12 @@
+{
+  "scored_items": 300,
+  "problems": [],
+  "percent_agreement": 0.7533333333333333,
+  "cohen_kappa": 0.514382587772066,
+  "agreed_labels": 209,
+  "needs_adjudication": 91,
+  "gold_balance": {
+    "true": 20,
+    "false": 189
+  }
+}

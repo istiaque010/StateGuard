@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Semantic assessment: classifier, general-purpose LLM, and hybrid (RQ3, RQ4)}
+\label{tab:semantic}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measure & Classifier & LLM & Hybrid \\
+\midrule
+Median latency (ms) & 199.7 & 210.3 & 206.0 \\
+Mean latency (ms) & 204.9 & 217.2 & 251.5 \\
+p95 latency (ms) & 243 & 274 & 455 \\
+Median input tokens & 480.5 & 249.5 & -- \\
+Unresolved answers & 63 & 0 & 0 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Provisional labels, 209 agreed items (20 violations)}} \\
+Precision & 0.25 & 0.26 & 0.31 \\
+Recall & 0.90 & 0.95 & 0.90 \\
+F1 [95\% CI] & 0.39 [0.26, 0.51] & 0.40 [0.27, 0.52] & 0.46 [0.31, 0.59] \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize 300 items. Classifier: JEV; LLM: \texttt{qwen2.5:7b}, local. Hybrid uses the classifier when $p \ge 0.7$ or $p \le 0.3$, otherwise the LLM. Unresolved answers count as violations. Labels are provisional: annotator independence is unconfirmed and disputed items were reviewed with AI assistance. Classifier calibration error (ECE): 0.20.}
+\end{table}

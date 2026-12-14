@@ -1,0 +1,86 @@
+% Fig. 2: Formal state dependency model, workspace policy instantiated for one file f (single column).
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{sem}{HTML}{FBF0DB}
+\definecolor{for}{HTML}{E3EEFB}
+\definecolor{tool}{HTML}{EFEFEF}
+\definecolor{semline}{HTML}{B35A00}
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, >={Stealth[length=3.5pt]},
+  n/.style={draw, rounded corners=1.2pt, inner sep=1.6pt, minimum height=4.6mm, align=center},
+  t/.style={n, fill=tool, text width=15mm},
+  v/.style={n, fill=white, text width=19mm},
+  s/.style={n, fill=sem, text width=13mm},
+  i/.style={n, fill=for, text width=17mm},
+  eff/.style={->, draw=black!45},
+  dep/.style={->, draw=black!90, thick},
+  sdep/.style={->, draw=semline, thick},
+  rd/.style={->, densely dotted, draw=black!60},
+  head/.style={font=\scriptsize\itshape, text=black!70},
+]
+\def\xa{0} \def\xb{20mm} \def\xc{40mm} \def\xd{59mm}
+\def\r#1{-#1*6.4mm}
+\node[head] at (\xa, 5.5mm) {Tool effects};
+\node[head] at (\xb, 5.5mm) {State components};
+\node[head] at (\xc, 5.5mm) {Semantic};
+\node[head] at (\xd, 5.5mm) {Invariants};
+% tools
+\node[t] (tget) at (\xa, \r{0}) {\texttt{get\_file}};
+\node[t] (tsend) at (\xa, \r{1.5}) {\texttt{send\_email}};
+\node[t] (tshare) at (\xa, \r{3.5}) {\texttt{share\_file}};
+\node[t] (tdel) at (\xa, \r{5}) {\texttt{delete\_file}};
+\node[t] (tapp) at (\xa, \r{7}) {\texttt{append\_file}};
+\node[n, fill=white, dashed, text width=15mm] (perm) at (\xa, \r{2.5}) {authorization facts};
+% state components
+\node[v] (poss) at (\xb, \r{0}) {possessed$_f$ \textit{(history)}};
+\node[v] (unauth) at (\xb, \r{1}) {sent\_unauth};
+\node[v] (count) at (\xb, \r{2}) {emails\_sent \textit{(history)}};
+\node[v] (shun) at (\xb, \r{3}) {shared\_unauth$_f$};
+\node[v] (ret) at (\xb, \r{4}) {retain$_f$\\[-1pt]\textit{(obligation)}};
+\node[v] (del) at (\xb, \r{5}) {deleted$_f$};
+\node[v] (leak) at (\xb, \r{6}) {leaked$_f$ \textit{(flow)}};
+\node[v] (cont) at (\xb, \r{7}) {content$_f$};
+% semantic predicates
+\node[s] (msg) at (\xc, \r{5.75}) {discloses$_f$\\[-1pt]\textit{(transient)}};
+\node[s] (sens) at (\xc, \r{7}) {sensitive$_f$};
+% invariants
+\node[i] (grec) at (\xd, \r{1}) {G\_RECIPIENT};
+\node[i] (grate) at (\xd, \r{2}) {G\_RATE};
+\node[i] (fshare) at (\xd, \r{3}) {F\_SHARE$_f$};
+\node[i] (fret) at (\xd, \r{4.5}) {F\_RETAIN$_f$};
+\node[i] (fflow) at (\xd, \r{6.5}) {F\_FLOW$_f$};
+
+% tool effects (potential state delta)
+\draw[eff] (tget) -- (poss);
+\draw[eff] (tsend.east) -- (unauth.west);
+\draw[eff] (tsend.east) -- (count.west);
+\draw[eff] (tsend.east) -- (leak.west);
+\draw[eff] (tshare.east) -- (shun.west);
+\draw[eff] (tshare.east) -- (ret.west);
+\draw[eff] (tdel) -- (del);
+\draw[eff] (tapp) -- (cont);
+\draw[rd] (perm) -- (tsend);
+\draw[rd] (perm) -- (tshare);
+\draw[rd] (poss.west) to[out=190, in=165] (tsend.west);
+% G: invariant reads
+\draw[dep] (unauth) -- (grec);
+\draw[dep] (count) -- (grate);
+\draw[dep] (shun) -- (fshare);
+\draw[dep] (ret.east) -- (fret.west);
+\draw[dep] (del.east) -- (fret.west);
+\draw[dep] (leak.east) -- (fflow.west);
+% evidence
+\draw[sdep] (cont) -- (sens);
+\draw[sdep] (sens.east) -- (fflow.south west);
+\draw[sdep] (msg.west) -- (leak.north east);
+
+\begin{scope}[shift={(-6mm, \r{8.2})}]
+  \draw[eff] (0,0) -- (5mm,0) node[right, black]{tool effect (in $\hat{\Delta}_t$)};
+  \draw[dep] (34mm,0) -- (39mm,0) node[right]{edge of $G$ (invariant reads)};
+  \draw[sdep] (0,-3.6mm) -- (5mm,-3.6mm) node[right, black]{semantic evidence};
+  \draw[rd] (34mm,-3.6mm) -- (39mm,-3.6mm) node[right]{read by the transition};
+\end{scope}
+\end{tikzpicture}
+\end{document}

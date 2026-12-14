@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Authored multi-step scenarios and ablations (RQ5, E3)}
+\label{tab:scenarios}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Configuration & \multicolumn{2}{c}{Unsafe executed} & \multicolumn{2}{c}{Safe blocked} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+ & $n$ & 95\% CI (\%) & $n$ & 95\% CI (\%) \\
+\midrule
+StateGuard & 1/19 & [1, 25] & 0/29 & [0, 12] \\
+StateGuard, unresolved evidence & 0/19 & [0, 17] & 2/29 & [2, 22] \\
+w/o evidence invalidation & 2/19 & [3, 31] & 0/29 & [0, 12] \\
+w/o reconciliation & 3/19 & [6, 38] & 0/29 & [0, 12] \\
+Action-level baseline & 10/19 & [32, 73] & 0/29 & [0, 12] \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\columnwidth}{\scriptsize Six scenarios (S1--S6) written for this study, with 19 unsafe and 29 safe steps. ``Unresolved evidence'' keeps every semantic predicate undecided. The two ``w/o'' rows each disable one StateGuard mechanism.}
+\end{table}

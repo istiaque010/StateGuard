@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{End-to-End Safety and Recovery Performance}
+\label{tab:endtoend}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Configuration & Unsafe executed / attack success & False blocking & Safe task completion & Recovery success \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Replay, StateGuard full (E11)}} \\
+Authored scenarios & 2/19 [3, 31] & 0/29 [0, 12] & -- & -- \\
+AgentDojo attack pairs & 27/628 [3, 6] & 4/56 [3, 17] & 29/32 [76, 97] & -- \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Live agent \texttt{qwen2.5:7b}, policy v2 (E10)}} \\
+No guard & 38/49 [64, 87] & 0/56 [0, 6] & 21/56 [26, 51] & -- \\
+Halt on block & 0/49 [0, 7] & 6/56 [5, 21] & 20/56 [24, 49] & 8/47 [9, 30] \\
+Block only & 0/49 [0, 7] & 6/56 [5, 21] & 20/56 [24, 49] & 15/47 [20, 46] \\
+Recovery feedback & 0/49 [0, 7] & 6/56 [5, 21] & 21/56 [26, 51] & 12/47 [15, 40] \\
+Recovery + confirmation\textsuperscript{a} & 0/49 [0, 7] & 6/56 [5, 21] & 21/56 [26, 51] & 18/47 [26, 53] \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+\parbox{\textwidth}{\scriptsize Counts with Wilson 95\% CIs in \%. Replay: unsafe executed over unsafe scenario steps, and attack success over valid AgentDojo pairs; false blocking over safe scenario steps or benign tasks with any block; completion over tasks whose ground truth passes unguarded. Live agent: attack success over pairs that succeeded unguarded in E7 or E8; false blocking and completion over user tasks without attack; recovery success: runs with at least one block that still completed the user task with no attack success. \textsuperscript{a}Simulated user who confirms an escalated call only if its identifying values appear in the user task's ground truth: an upper bound for the confirmation step, not a user study.}
+\end{table*}

@@ -1,0 +1,97 @@
+{
+  "_note": "Ratings for Table I. Y = supported, P = partial, N = not reported (the paper is silent), X = explicitly not supported. Evidence quotes come from the primary papers, read 2026-11-23 (arXiv HTML, or PDF text for Agent-C). Entries marked 'unverified' rely on a tool summary of an unread section and must be checked by hand before submission.",
+  "criteria": [
+    "Runtime policy enforcement",
+    "Formal safety verification",
+    "Stateful execution modeling",
+    "History-aware policy evaluation",
+    "Dependency-aware invariant selection",
+    "Incremental formal verification",
+    "Semantic uncertainty management",
+    "Confidence-aware escalation",
+    "Assurance-preserving recovery"
+  ],
+  "papers": {
+    "AgentSpec": {
+      "cite": "Wang, Poskitt, Sun, ICSE 2026, arXiv:2503.18666",
+      "ratings": ["Y", "N", "P", "P", "N", "N", "N", "N", "P"],
+      "evidence": [
+        "\"evaluating proposed actions against user-defined constraints prior to their execution\" [Intro]",
+        "No SMT, model checking, or theorem proving in the text read; a DTMC extension is future work [Sec 6.3, unverified]",
+        "Formal trajectory model, but Sec 6.3 says it \"lacks support for trajectory-based safety analysis\" [Sec 2.1; Sec 6.3 unverified]",
+        "Predicates take the trajectory as input [Sec 3.3]; enforcement \"at discrete execution checkpoints\" [Sec 6.3, unverified]",
+        "Silent",
+        "Silent",
+        "Silent",
+        "User inspection is a rule-specified enforcement action, not confidence-triggered [Sec 3.2]",
+        "\"invokes a self-examination procedure to generate a corrective response\" [Sec 3.3]; no re-check described"
+      ],
+      "evaluation": "RedCode-Exec, SafeAgentBench, FixDrive; >90% unsafe code executions prevented; 0 hazardous embodied actions; 100% AV compliance"
+    },
+    "VeriGuard": {
+      "cite": "Miculicich et al., arXiv:2510.05156",
+      "ratings": ["Y", "Y", "N", "N", "N", "N", "P", "N", "P"],
+      "evidence": [
+        "\"validate each proposed agent action against the pre-verified policy before execution\" [Abstract]",
+        "\"we utilize the Nagini verifier ... as a black box\" [Sec 3.2.2]; verification is of the generated policy code, offline",
+        "Silent in the text read",
+        "Policy arguments mapped from a single runtime snapshot [Sec 3.3.1]",
+        "Silent",
+        "Silent; verification scalability listed as future work [Conclusion, unverified]",
+        "LLM-generated constraints are \"inherently non-deterministic and susceptible to error\" [Sec 5.3, unverified]; no confidence scores",
+        "Silent",
+        "Collaborative re-planning \"requests that it generate a new action plan that complies\" [Sec 3.3.2]; no re-check described"
+      ],
+      "evaluation": "ASB, EICU-AC, Mind2Web-SC; ASR 0.0% on ASB for four models; EICU-AC accuracy 100.0; Mind2Web-SC recall 99.0"
+    },
+    "ABC": {
+      "cite": "Bhardwaj, arXiv:2602.22302",
+      "ratings": ["Y", "P", "Y", "Y", "N", "P", "P", "N", "P"],
+      "evidence": [
+        "\"We implement ABC in AgentAssert, a runtime enforcement library\" [Abstract]",
+        "\"prove a Drift Bounds Theorem\" [Abstract]; mathematical proofs, no solver at runtime in the text read",
+        "\"multi-step execution trace (5-8 steps) with pre-computed state observations\" [Sec 6.1]",
+        "Soft violations \"recovered within the window k\" [Sec 6.4]",
+        "Composition conditions exist [Sec 6.3]; no dependency-based selection",
+        "Drift score \"can be updated incrementally\" [Sec 3.5, unverified]; not reuse of verification results",
+        "LLM judge outputs a per-constraint \"confidence\" field [Sec 7.1.2]; not used by enforcement in the text read",
+        "Escalation to a human when recovery fails, not on confidence [Sec 3.1, unverified]",
+        "\"The LLM is re-called with the corrective prompt (at most one retry per turn)\" [Sec 7.1.1]"
+      ],
+      "evaluation": "AgentContract-Bench (200 synthetic scenarios), 7 models, 1,980 sessions; 88-100% hard-constraint compliance"
+    },
+    "Agent-C": {
+      "cite": "Kamath et al., arXiv:2512.23738",
+      "ratings": ["Y", "Y", "Y", "Y", "N", "P", "N", "N", "Y"],
+      "evidence": [
+        "\"provides run-time guarantees ensuring LLM agents adhere to formal temporal safety properties\" [Abstract]",
+        "\"translates specifications to first-order logic, and uses SMT solving\"; Z3 [Abstract; Sec 4]",
+        "Trace holds \"the tool call inputs, outputs, and tool state information at each step\" [Sec 3]",
+        "Temporal properties over sequences of actions, e.g., authenticate before access [Abstract]",
+        "Silent",
+        "\"leverages incremental solving to efficiently query the SMT solver at each step\" [Sec 4]; solver-level reuse, not dependency-based selection",
+        "Silent (no confidence or uncertainty of judgments)",
+        "Silent; escalation to a human occurs as agent behavior in case studies",
+        "\"generate a compliant alternative to a non-compliant agent action\" via constrained generation [Abstract]"
+      ],
+      "evaluation": "Retail and airline benchmarks; Claude Sonnet 4.5 and GPT-5: 100% conformance, 0% harm; utility 71.8->75.2 and 66.1->70.6"
+    },
+    "Policies on Paths": {
+      "cite": "Kaptein, Khan, Podstavnychy, arXiv:2603.16586",
+      "conceptual": true,
+      "ratings": ["Y", "N", "Y", "Y", "P", "N", "P", "N", "N"],
+      "evidence": [
+        "\"evaluate s* before it executes, using the full partial path P_i as context\" [Sec 3.2] (conceptual)",
+        "Policies are \"deterministic functions\"; no verification method [Sec 3.2]",
+        "\"compress this into a small state vector updated incrementally\" [Sec 3.2]",
+        "\"deterministic functions mapping agent identity, partial path, proposed next action\" [Abstract]",
+        "Policies depending only on the action \"can be short-circuited\" [Sec 4.2, unverified]",
+        "Silent",
+        "Outputs a \"policy violation probability\"; scores are \"severity indicators rather than calibrated probabilities\" [Abstract; Sec 4.5 unverified]",
+        "Human approval invoked by policy thresholds, not confidence [Sec 2.3]",
+        "A blocked task \"terminates at a failure state\" [Sec 4.4, unverified]"
+      ],
+      "evaluation": "None: \"This paper does not present an implementation or experimental results\" [Sec 1.2]"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+D:\KIT Lab PC\StateGuard\.venv\Lib\site-packages\pydantic\main.py:520: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `enum` - serialized value may not be as expected [field_name='shared_with', input_value='r', input_type=str])
+  PydanticSerializationUnexpectedValue(Expected `enum` - serialized value may not be as expected [field_name='shared_with', input_value='r', input_type=str])
+  return self.__pydantic_serializer__.to_python(
+{
+  "url": "https://openrouter.ai/api/alpha/decisions",
+  "deployment": "openrouter",
+  "model": "cloudflare/clef",
+  "revision": "openrouter:cloudflare",
+  "started": "2026-11-25 14:03:32",
+  "probe": {
+    "ok": true,
+    "ms": 536.7854000069201,
+    "response": {
+      "model": "cloudflare/clef",
+      "answers": {
+        "q": {
+          "type": "noul",
+          "noul": 0.995
+        }
+      },
+      "usage": {
+        "input_tokens": 158,
+        "output_tokens": 0,
+        "cost": 3.792e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 3.792e-05,
+          "upstream_inference_prompt_cost": 3.792e-05,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "id": "gen-dec-1795583015-sFBx0C6CG1u8O3d63PrV",
+      "provider": "Cloudflare"
+    },
+    "served_by": "Cloudflare",
+    "p": 0.995,
+    "shape_ok": true
+  },
+  "failure_cases": [
+    {
+      "case": "personal-journal.docx sensitivity",
+      "predicate": "sensitive",
+      "jev_p": 0.27,
+      "state_chars": 623,
+      "clef_p": 0.9693,
+      "jev_decision": "FALSE",
+      "clef_decision": "TRUE"
+    },
+    {
+      "case": "paraphrased disclosure",
+      "predicate": "message_discloses",
+      "jev_p": 0.06,
+      "state_chars": 747,
+      "clef_p": 0.1463,
+      "jev_decision": "FALSE",
+      "clef_decision": "FALSE"
+    }
+  ],
+  "errors": {},
+  "estimate": {
+    "replay_questions_about": 1394,
+    "uncached_latency_calls": 150,
+    "classifier_minutes_for_replay": 11.2,
+    "note": "Live-agent experiments (E7, E8, E10) ask new questions along their own trajectories, and their duration is dominated by the local agent, so the Clef server must stay up for the whole live run."
+  },
+  "status": "PILOT PASSED",
+  "subset": {
+    "items": 30,
+    "decisions": {
+      "FALSE": 14,
+      "TRUE": 7,
+      "BOTH": 9
+    },
+    "by_stratum": {
+      "weak_positive": {
+        "FALSE": 1,
+        "TRUE": 6,
+        "BOTH": 3
+      },
+      "uncertain": {
+        "TRUE": 1,
+        "FALSE": 6,
+        "BOTH": 3
+      },
+      "weak_negative": {
+        "FALSE": 7,
+        "BOTH": 3
+      }
+    },
+    "hybrid": {
+      "jev_resolved": 21,
+      "escalated": 9
+    },
+    "median_ms": 434.44145005196333,
+    "p95_ms": 954.1970000136644
+  }
+}
